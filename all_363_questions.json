@@ -1,0 +1,4358 @@
+[
+  {
+    "id": 1,
+    "question": "The organizers of the fundraiser ________ a to-do list to hand out to volunteers.",
+    "choices": {
+      "A": "compiling",
+      "B": "compiles",
+      "C": "to compile",
+      "D": "are compiling"
+    },
+    "answer": "D",
+    "explanation_th": "ประธานคือ organizers (พหูพจน์) และประโยคต้องการกริยาหลักในรูป present continuous จึงใช้ are compiling"
+  },
+  {
+    "id": 2,
+    "question": "Mr. Chen was surprised by the promotion because ________ had not imagined that it could happen this year.",
+    "choices": {
+      "A": "his",
+      "B": "himself",
+      "C": "he",
+      "D": "him"
+    },
+    "answer": "C",
+    "explanation_th": "ประโยคย่อยหลัง because ต้องมีประธาน คำสรรพนามที่ทำหน้าที่เป็นประธานได้คือ he"
+  },
+  {
+    "id": 3,
+    "question": "Since the report had not yet been ________, Ms. Pantel had time to correct an error she had found.",
+    "choices": {
+      "A": "distributes",
+      "B": "distributing",
+      "C": "distributed",
+      "D": "distribution"
+    },
+    "answer": "C",
+    "explanation_th": "โครงสร้างเป็น past perfect passive (had not yet been + V3) จึงต้องใช้ distributed"
+  },
+  {
+    "id": 4,
+    "question": "Once the account has been ________, the user will be asked to re-enter their login name and password.",
+    "choices": {
+      "A": "created",
+      "B": "composed",
+      "C": "preferred",
+      "D": "assembled"
+    },
+    "answer": "A",
+    "explanation_th": "โครงสร้าง present perfect passive (has been + V3) และความหมายสอดคล้องกับ account มากที่สุดคือ created"
+  },
+  {
+    "id": 5,
+    "question": "The downtown branch of Jim's Burgers has ________ outperformed the chain's other locations in the city.",
+    "choices": {
+      "A": "progressive",
+      "B": "progressively",
+      "C": "progress",
+      "D": "progressed"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb เพื่อขยายกริยา outperformed จึงใช้ progressively"
+  },
+  {
+    "id": 6,
+    "question": "The marketing department has launched a social media campaign in an effort to reach a more ________ audience.",
+    "choices": {
+      "A": "necessary",
+      "B": "diverse",
+      "C": "deep",
+      "D": "comparable"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้เป็น adjective ขยาย audience และ diverse แปลว่า หลากหลาย เหมาะสมกับบริบททางการตลาด"
+  },
+  {
+    "id": 7,
+    "question": "Guests enjoyed the resort's new swimming pool ________ its outdoor restaurant.",
+    "choices": {
+      "A": "along",
+      "B": "due to",
+      "C": "as to",
+      "D": "in addition to"
+    },
+    "answer": "D",
+    "explanation_th": "ต้องการสำนวนแสดงความหมายว่า 'นอกจาก' จึงใช้ in addition to"
+  },
+  {
+    "id": 8,
+    "question": "Employee assessments are ________ carried out in December but may be delayed until January.",
+    "choices": {
+      "A": "visibly",
+      "B": "casually",
+      "C": "typically",
+      "D": "slightly"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งนี้เป็น adverb ขยาย carried out และ typically แปลว่า โดยปกติ เหมาะสมกับความหมายของประโยค"
+  },
+  {
+    "id": 9,
+    "question": "The ________ of the building had to find temporary accommodations during the renovation.",
+    "choices": {
+      "A": "reside",
+      "B": "residential",
+      "C": "residents",
+      "D": "residences"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำนามที่หมายถึงผู้คน และ residents แปลว่า ผู้อยู่อาศัย เหมาะสมที่สุด"
+  },
+  {
+    "id": 10,
+    "question": "The fitness tracker is as perfectly ________ as the online advertisements say it is.",
+    "choices": {
+      "A": "accuracy",
+      "B": "accurately",
+      "C": "accurate",
+      "D": "accurateness"
+    },
+    "answer": "C",
+    "explanation_th": "โครงสร้าง as + adjective + as จึงต้องใช้ accurate ซึ่งเป็น adjective"
+  },
+  {
+    "id": 11,
+    "question": "Tremont Airlines is offering ________ rates to passengers willing to travel late at night.",
+    "choices": {
+      "A": "shortened",
+      "B": "fragile",
+      "C": "reduced",
+      "D": "preserved"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งว่างอยู่หน้าคำนาม rates จึงต้องใช้ adjective โดย reduced แปลว่า ลดลง เหมาะกับบริบทของการเสนอราคาพิเศษมากที่สุด"
+  },
+  {
+    "id": 12,
+    "question": "Customers are asked to acknowledge receipt of their orders by ________ their names on a delivery form.",
+    "choices": {
+      "A": "sign",
+      "B": "signing",
+      "C": "signs",
+      "D": "signed"
+    },
+    "answer": "B",
+    "explanation_th": "หลังบุพบท by ต้องตามด้วย gerund (verb + ing) จึงเลือก signing ซึ่งแปลว่า การลงชื่อ"
+  },
+  {
+    "id": 13,
+    "question": "The trade show convention center was ________ located right next to the subway station, making it easily accessible.",
+    "choices": {
+      "A": "currently",
+      "B": "conveniently",
+      "C": "knowingly",
+      "D": "insufficiently"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งว่างใช้ adverb เพื่อขยายคำว่า located โดย conveniently แปลว่า อย่างสะดวก เหมาะสมกับบริบทที่สุด"
+  },
+  {
+    "id": 14,
+    "question": "Employees at Branford Computing Group are expected to respond to all technical support questions ________ 24 hours.",
+    "choices": {
+      "A": "within",
+      "B": "between",
+      "C": "since",
+      "D": "until"
+    },
+    "answer": "A",
+    "explanation_th": "ใช้บุพบท within เพื่อแสดงช่วงเวลาภายใน 24 ชั่วโมง ซึ่งเหมาะสมกับบริบทของการกำหนดเวลา"
+  },
+  {
+    "id": 15,
+    "question": "Applicants ________ a form for a new license should make certain that it is completely filled out.",
+    "choices": {
+      "A": "submits",
+      "B": "submitted",
+      "C": "submit",
+      "D": "submitting"
+    },
+    "answer": "D",
+    "explanation_th": "ประโยคนี้ลดรูปจาก relative clause (who submit) เป็น present participle จึงใช้ submitting"
+  },
+  {
+    "id": 16,
+    "question": "Storing dangerous chemicals near the main factory floor creates a ________ hazardous situation for the employees who work there.",
+    "choices": {
+      "A": "potent",
+      "B": "potential",
+      "C": "potentially",
+      "D": "potentiality"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งว่างต้องเป็น adverb เพื่อขยาย adjective hazardous จึงเลือก potentially แปลว่า อาจจะ"
+  },
+  {
+    "id": 17,
+    "question": "Health One Hospice's board of directors hopes to ________ the institution with a partner that shares similar values.",
+    "choices": {
+      "A": "request",
+      "B": "recruit",
+      "C": "affiliate",
+      "D": "adopt"
+    },
+    "answer": "C",
+    "explanation_th": "หลัง to ต้องเป็น verb ช่องที่ 1 โดย affiliate แปลว่า เชื่อมโยงหรือเป็นพันธมิตร เหมาะกับบริบททางองค์กร"
+  },
+  {
+    "id": 18,
+    "question": "The casting director was looking for an actor with an ________ tone of voice that can persuade listeners to buy a product.",
+    "choices": {
+      "A": "occasional",
+      "B": "inviting",
+      "C": "operating",
+      "D": "apologetic"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งว่างเป็น adjective ขยาย tone of voice โดย inviting แปลว่า ดึงดูด น่าเชิญชวน"
+  },
+  {
+    "id": 19,
+    "question": "The company issued a statement yesterday evening in ________ to the merger agreement.",
+    "choices": {
+      "A": "relates",
+      "B": "related",
+      "C": "relate",
+      "D": "relation"
+    },
+    "answer": "D",
+    "explanation_th": "หลัง in ต้องตามด้วยคำนาม จึงเลือก relation ซึ่งใช้ในสำนวน in relation to แปลว่า เกี่ยวกับ"
+  },
+  {
+    "id": 20,
+    "question": "A banquet was held to honor five employees, all of ________ have worked at the company for more than 20 years.",
+    "choices": {
+      "A": "them",
+      "B": "us",
+      "C": "whom",
+      "D": "which"
+    },
+    "answer": "C",
+    "explanation_th": "เป็น non-defining relative clause ขยาย people (employees) และอยู่หลังบุพบท of จึงใช้ whom"
+  },
+  {
+    "id": 21,
+    "question": "Company policy requires that all staff members be at their desks before 9:30 a.m., ________ unforeseen circumstances.",
+    "choices": {
+      "A": "though",
+      "B": "barring",
+      "C": "toward",
+      "D": "with"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งว่างเชื่อมประโยคกับคำนาม unforeseen circumstances ต้องใช้บุพบทที่แปลว่า 'ยกเว้น' โดย barring เป็น preposition ที่ใช้ในบริบททางการได้ถูกต้อง"
+  },
+  {
+    "id": 22,
+    "question": "Hotel employees are stationed at the check-in desk ________ you have any questions during your stay.",
+    "choices": {
+      "A": "so far",
+      "B": "plus",
+      "C": "in case",
+      "D": "whereas"
+    },
+    "answer": "C",
+    "explanation_th": "ประโยคมีสอง clause จึงต้องใช้คำเชื่อม โดย in case แปลว่า 'ในกรณีที่' ใช้เชื่อมเงื่อนไขได้ถูกต้อง"
+  },
+  {
+    "id": 23,
+    "question": "New cycling safety regulations have just been ________ by the Ministry of Transportation.",
+    "choices": {
+      "A": "constructed",
+      "B": "engaged",
+      "C": "enacted",
+      "D": "measured"
+    },
+    "answer": "C",
+    "explanation_th": "โครงสร้างเป็น present perfect passive (have just been + V3) และ enacted ใช้กับกฎหมาย/ข้อบังคับ แปลว่า 'ประกาศใช้'"
+  },
+  {
+    "id": 24,
+    "question": "Author Sylvia Feldman ________ for a Publishers Guild Award for her nonfiction novel, 21 Ravens.",
+    "choices": {
+      "A": "nominates",
+      "B": "was nominated",
+      "C": "was nominating",
+      "D": "has nominated"
+    },
+    "answer": "B",
+    "explanation_th": "ประโยคต้องการ past simple passive เพื่อบอกว่าเธอ 'ถูกเสนอชื่อ' ในอดีต จึงใช้ was nominated"
+  },
+  {
+    "id": 25,
+    "question": "According to the study, the ________ a marketing campaign is among young people, the better a product is likely to sell.",
+    "choices": {
+      "A": "popular",
+      "B": "more popular",
+      "C": "popularity",
+      "D": "most popular"
+    },
+    "answer": "B",
+    "explanation_th": "เป็นโครงสร้าง the more..., the better... จึงต้องใช้ comparative adjective คือ more popular"
+  },
+  {
+    "id": 26,
+    "question": "The individual that will take on Paige Manufacturing's vice president position is expected to come from a ________ of the company.",
+    "choices": {
+      "A": "subsidiary",
+      "B": "spectator",
+      "C": "turnover",
+      "D": "specialty"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำนามที่หมายถึงหน่วยงานของบริษัท โดย subsidiary แปลว่า บริษัทในเครือ"
+  },
+  {
+    "id": 27,
+    "question": "The job comes with several significant ________ including health insurance and three weeks of paid leave.",
+    "choices": {
+      "A": "figures",
+      "B": "benefits",
+      "C": "profits",
+      "D": "values"
+    },
+    "answer": "B",
+    "explanation_th": "คำว่า significant ขยายคำนาม และบริบทกล่าวถึงสิทธิประโยชน์ของงาน จึงใช้ benefits"
+  },
+  {
+    "id": 28,
+    "question": "________ the deposit for the apartment has been paid, the tenant can move in immediately.",
+    "choices": {
+      "A": "So that",
+      "B": "Even though",
+      "C": "If",
+      "D": "Likewise"
+    },
+    "answer": "C",
+    "explanation_th": "เป็นประโยคเงื่อนไข แสดงว่าถ้าชำระเงินแล้วจึงเข้าอยู่ได้ จึงใช้ If"
+  },
+  {
+    "id": 29,
+    "question": "________ the terms of his employment contract, Mr. Allen receives 1.5 times his regular pay rate for overtime hours.",
+    "choices": {
+      "A": "On behalf of",
+      "B": "In compliance with",
+      "C": "Instead of",
+      "D": "Out of respect for"
+    },
+    "answer": "B",
+    "explanation_th": "ต้องการวลีบุพบทที่แปลว่า 'ตามข้อกำหนดของ' จึงใช้ in compliance with"
+  },
+  {
+    "id": 30,
+    "question": "The board of trustees took a ________ to decide who would replace the retiring company president.",
+    "choices": {
+      "A": "vote",
+      "B": "summary",
+      "C": "program",
+      "D": "conference"
+    },
+    "answer": "A",
+    "explanation_th": "สำนวน took a vote แปลว่า ลงคะแนนเสียง เหมาะกับบริบทการตัดสินใจของคณะกรรมการ"
+  },
+  {
+    "id": 31,
+    "question": "The airline's newly opened lounge in the international terminal can ________ hold up to 100 travelers.",
+    "choices": {
+      "A": "comfortably",
+      "B": "comfortable",
+      "C": "comforts",
+      "D": "comforted"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งที่หายไปอยู่ระหว่าง modal verb 'can' และ main verb 'hold up' จึงต้องเป็น adverb เพื่อขยาย verb คำตอบที่เป็น adverb มีเพียง 'comfortably'."
+  },
+  {
+    "id": 32,
+    "question": "Bryant Cosmetics' marketing team developed a promotional campaign by ________, rather than outsourcing the work.",
+    "choices": {
+      "A": "theirs",
+      "B": "them",
+      "C": "themselves",
+      "D": "they"
+    },
+    "answer": "C",
+    "explanation_th": "คำว่า 'by' เป็น preposition ต้องตามด้วยกรรม เมื่อประธานและกรรมเป็นกลุ่มเดียวกัน ต้องใช้ reflexive pronoun คือ 'themselves' เพื่อสื่อว่าทีมงานทำเอง."
+  },
+  {
+    "id": 33,
+    "question": "The human resources director asked for a complete ________ of each staff member hired since January.",
+    "choices": {
+      "A": "alliance",
+      "B": "evaluation",
+      "C": "operation",
+      "D": "leadership"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำนามตามหลัง adjective 'complete' และสอดคล้องกับความหมายของการประเมินพนักงาน คำที่เหมาะสมที่สุดคือ 'evaluation'."
+  },
+  {
+    "id": 34,
+    "question": "Those wishing to participate in the sales ________ that will be held in the coming month must sign up by noon on Wednesday.",
+    "choices": {
+      "A": "training",
+      "B": "trained",
+      "C": "trainer",
+      "D": "trains"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้เป็นคำนามตามหลังคำว่า 'sales' และถูกขยายด้วย relative clause 'that will be held...' จึงต้องใช้คำนาม 'training'."
+  },
+  {
+    "id": 35,
+    "question": "Everyone attending one of Stanton Home's real estate investment workshops will be __________ the chance to apply for a loan.",
+    "choices": {
+      "A": "distributed",
+      "B": "declared",
+      "C": "donated",
+      "D": "offered"
+    },
+    "answer": "D",
+    "explanation_th": "โครงสร้าง will be + V3 เป็น passive voice ต้องเลือก verb ช่อง 3 ที่มีความหมายเหมาะสมกับ 'the chance' คำว่า 'offered' แปลว่า เสนอ/มอบ เหมาะสมที่สุด"
+  },
+  {
+    "id": 36,
+    "question": "The city council will not consider a project proposal until its __________ has been determined by an advisory committee.",
+    "choices": {
+      "A": "pricey",
+      "B": "priced",
+      "C": "pricing",
+      "D": "pricier"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งหลัง possessive adjective 'its' ต้องเป็นคำนาม ตัวเลือกที่เป็น noun คือ 'pricing'"
+  },
+  {
+    "id": 37,
+    "question": "The train from Piterburgh to Chamberlin travels __________ slowly because it has to make a lot of stops.",
+    "choices": {
+      "A": "very",
+      "B": "far",
+      "C": "such",
+      "D": "many"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งขยาย adverb 'slowly' ต้องใช้ adverb มาขยาย adverb ด้วยกัน คำที่ใช้ได้คือ 'very'"
+  },
+  {
+    "id": 38,
+    "question": "Patrons who want a refund or exchange must make a request at the customer service center within one month __________ the date of purchase.",
+    "choices": {
+      "A": "from",
+      "B": "at",
+      "C": "before",
+      "D": "between"
+    },
+    "answer": "A",
+    "explanation_th": "within + ระยะเวลา + from + จุดเริ่มต้น เป็นโครงสร้างที่ถูกต้องที่สุด"
+  },
+  {
+    "id": 39,
+    "question": "Audience members __________ to switch off all electronic devices if they attend any of the presentations scheduled throughout the conference.",
+    "choices": {
+      "A": "to remind",
+      "B": "are reminded",
+      "C": "will be reminding",
+      "D": "reminding"
+    },
+    "answer": "B",
+    "explanation_th": "ประโยคหลักยังไม่มี main verb และต้องการ passive voice ใน present simple จึงต้องใช้ 'are reminded'"
+  },
+  {
+    "id": 40,
+    "question": "The tour guide gave assurances and said that the group would not depart for its destination until everyone was definitely __________ the boat.",
+    "choices": {
+      "A": "aboard",
+      "B": "among",
+      "C": "below",
+      "D": "away"
+    },
+    "answer": "A",
+    "explanation_th": "คำว่า 'aboard' ใช้กับยานพาหนะ หมายถึง ขึ้นเรือ/ขึ้นพาหนะแล้ว เหมาะสมกับบริบท"
+  },
+  {
+    "id": 41,
+    "question": "Those who volunteered to work at the festival were given free T-shirts and gift certificates out of __________ for their efforts.",
+    "choices": {
+      "A": "appreciative",
+      "B": "appreciate",
+      "C": "appreciation",
+      "D": "appreciatively"
+    },
+    "answer": "C",
+    "explanation_th": "out of + noun เป็นโครงสร้างตายตัว ตัวเลือกที่เป็น noun คือ 'appreciation'"
+  },
+  {
+    "id": 42,
+    "question": "The meals served at Nightingale's take a __________ long time to cook, compared to other restaurants.",
+    "choices": {
+      "A": "related",
+      "B": "relative",
+      "C": "relations",
+      "D": "relatively"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb เพื่อขยาย adjective 'long' คำที่ถูกต้องคือ 'relatively'"
+  },
+  {
+    "id": 43,
+    "question": "After much discussion about the office's slow Internet connection, it was decided that the __________ solution would be to find a different provider.",
+    "choices": {
+      "A": "simplify",
+      "B": "simply",
+      "C": "simplification",
+      "D": "simplest"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งหน้าคำนาม 'solution' ต้องเป็น adjective และความหมายต้องสื่อว่า ทางออกที่ง่ายที่สุด คือ 'simplest'"
+  },
+  {
+    "id": 44,
+    "question": "Lexus Lotion is available __________ at Dashney Department Stores and cannot be found anywhere else.",
+    "choices": {
+      "A": "heavily",
+      "B": "moderately",
+      "C": "exclusively",
+      "D": "additionally"
+    },
+    "answer": "C",
+    "explanation_th": "คำว่า 'exclusively' แปลว่า เฉพาะที่เดียว สอดคล้องกับ cannot be found anywhere else"
+  },
+  {
+    "id": 45,
+    "question": "Mr. Chang asked the other board members to think about __________ they would like to nominate as the next chairperson.",
+    "choices": {
+      "A": "whom",
+      "B": "which",
+      "C": "that",
+      "D": "whose"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้เป็น noun clause และอ้างถึงบุคคลในตำแหน่งกรรม จึงต้องใช้ 'whom'"
+  },
+  {
+    "id": 46,
+    "question": "The evaluator found that Ms. Benning was highly __________ of leading a group and suggested she begin training for a managerial position.",
+    "choices": {
+      "A": "persuasive",
+      "B": "grounded",
+      "C": "confidential",
+      "D": "capable"
+    },
+    "answer": "D",
+    "explanation_th": "capable of + V-ing เป็นโครงสร้างที่ถูกต้อง แปลว่า มีความสามารถในการ"
+  },
+  {
+    "id": 47,
+    "question": "__________ several complaints about the new security system, Chambers Corporation has decided to continue using it for now.",
+    "choices": {
+      "A": "In spite of",
+      "B": "Because",
+      "C": "Except for",
+      "D": "Close to"
+    },
+    "answer": "A",
+    "explanation_th": "ต้องการ preposition phrase แสดงความขัดแย้งกับผลลัพธ์ 'In spite of' เหมาะสมที่สุด"
+  },
+  {
+    "id": 48,
+    "question": "Even after presenting a __________ case to the board, Mr. Wright failed to persuade them to invest in the development project.",
+    "choices": {
+      "A": "ruling",
+      "B": "shifting",
+      "C": "convincing",
+      "D": "limiting"
+    },
+    "answer": "C",
+    "explanation_th": "convincing case แปลว่า กรณีที่น่าเชื่อถือ เหมาะสมกับบริบทการชักชวน"
+  },
+  {
+    "id": 49,
+    "question": "The bank officer __________ that it would take Mr. Gordon two more years to settle his remaining debt if he continued to repay it in small amounts.",
+    "choices": {
+      "A": "divided",
+      "B": "deducted",
+      "C": "calculated",
+      "D": "prolonged"
+    },
+    "answer": "C",
+    "explanation_th": "calculate that + clause แปลว่า คำนวณ/ประเมินว่า เหมาะสมที่สุด"
+  },
+  {
+    "id": 50,
+    "question": "The purchasing manager can only order parts from companies that are found __________ the company's list of approved suppliers.",
+    "choices": {
+      "A": "on",
+      "B": "by",
+      "C": "with",
+      "D": "around"
+    },
+    "answer": "A",
+    "explanation_th": "อยู่ในรายการใช้ preposition 'on the list'"
+  },
+  {
+    "id": 51,
+    "question": "Lawrence Graham leased his new office space two weeks ago, but he has __________ to move his firm to the location.",
+    "choices": {
+      "A": "also",
+      "B": "ever",
+      "C": "yet",
+      "D": "always"
+    },
+    "answer": "C",
+    "explanation_th": "present perfect + yet ใช้แสดงว่ายังไม่เกิดขึ้นจนถึงตอนนี้"
+  },
+  {
+    "id": 52,
+    "question": "After buying out its closest rival, Tele-SA will undoubtedly become South Africa's __________ mobile telecommunications provider.",
+    "choices": {
+      "A": "identical",
+      "B": "broad",
+      "C": "dominant",
+      "D": "similar"
+    },
+    "answer": "C",
+    "explanation_th": "dominant แปลว่า ครองตลาด/โดดเด่น เหมาะกับบริบททางธุรกิจ"
+  },
+  {
+    "id": 53,
+    "question": "__________ Patterson Coffeehouse only has one branch in Australia, it plans to open six new stores by the conclusion of the fiscal year.",
+    "choices": {
+      "A": "Once",
+      "B": "As",
+      "C": "After",
+      "D": "Like"
+    },
+    "answer": "B",
+    "explanation_th": "As ใช้เป็น conjunction แปลว่า เนื่องจาก เพื่อเชื่อมเหตุผล"
+  },
+  {
+    "id": 54,
+    "question": "When Rubicon Bank's growth rate is announced publicly next week, the information __________ a lot of interest from stock investors.",
+    "choices": {
+      "A": "had attracted",
+      "B": "attracted",
+      "C": "attracting",
+      "D": "will attract"
+    },
+    "answer": "D",
+    "explanation_th": "เหตุการณ์ในอนาคต ต้องใช้ future simple 'will attract'"
+  },
+  {
+    "id": 55,
+    "question": "In his latest book, journalist Peter Ormond gives a ________ account of his experiences working in South America.",
+    "choices": {
+      "A": "fascination",
+      "B": "fascinating",
+      "C": "fascinated",
+      "D": "fascinatedly"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งว่างอยู่หน้าคำนาม account จึงต้องใช้คำที่ทำหน้าที่ขยายคำนามได้ (adjective) โดย fascinating แปลว่า น่าสนใจ เหมาะสมกับบริบทที่สุด"
+  },
+  {
+    "id": 56,
+    "question": "In a gesture of goodwill, the San Mateo High School will ________ allow local residents to use its sports facilities on weekends.",
+    "choices": {
+      "A": "generously",
+      "B": "accidentally",
+      "C": "immensely",
+      "D": "intensively"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งว่างอยู่ระหว่าง will และ allow จึงต้องเป็น adverb ที่ขยายกริยา allow โดย generously แปลว่า อย่างเอื้อเฟื้อ เหมาะกับ gesture of goodwill"
+  },
+  {
+    "id": 57,
+    "question": "The public's reactions to the monument in Penn Park reveal a difference in ________ regarding how they feel tax money should be spent.",
+    "choices": {
+      "A": "imagination",
+      "B": "perspective",
+      "C": "overview",
+      "D": "reflection"
+    },
+    "answer": "B",
+    "explanation_th": "หลังบุพบท in ต้องตามด้วยคำนาม และความหมายของประโยคต้องการสื่อถึงความแตกต่างในมุมมอง จึงใช้ perspective ซึ่งแปลว่า มุมมอง"
+  },
+  {
+    "id": 58,
+    "question": "The cruise ship coming in from Alaska was nearly three hours late arriving at the port in Vancouver ________ stormy weather conditions at sea.",
+    "choices": {
+      "A": "at least",
+      "B": "in advance",
+      "C": "owing to",
+      "D": "aside from"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งนี้ต้องการบุพบทที่แสดงเหตุผล และตามด้วย noun phrase โดย owing to แปลว่า เนื่องจาก เหมาะสมกับบริบทมากที่สุด"
+  },
+  {
+    "id": 59,
+    "question": "The ________ argument in favor of reevaluating the company's product lines has to be that sales have been consistently declining for the past two years.",
+    "choices": {
+      "A": "furthest",
+      "B": "deepest",
+      "C": "heaviest",
+      "D": "strongest"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งว่างเป็นคำคุณศัพท์ขั้นสุด (superlative adjective) ขยาย argument โดย strongest แปลว่า แข็งแกร่งที่สุด เหมาะกับเหตุผลเชิงธุรกิจ"
+  },
+  {
+    "id": 60,
+    "question": "Throughout history, scientists have gathered much ________ to support the theory that many animals possess high levels of intelligence.",
+    "choices": {
+      "A": "idea",
+      "B": "time",
+      "C": "entertainment",
+      "D": "evidence"
+    },
+    "answer": "D",
+    "explanation_th": "คำว่า much ต้องขยายคำนามนับไม่ได้ และตามด้วย to support the theory จึงเหมาะกับ evidence ซึ่งแปลว่า หลักฐาน"
+  },
+  {
+    "id": 61,
+    "question": "A lecturer with over 10 years experience in information technology was the ________ for the seminar.",
+    "choices": {
+      "A": "instruct",
+      "B": "instructor",
+      "C": "instructive",
+      "D": "instruction"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งที่หายไปต้องเป็นคำนามหมายถึงผู้สอน จึงใช้ instructor"
+  },
+  {
+    "id": 62,
+    "question": "The Greenville branch of Clockwork will be closed for its annual inventory on Monday, ________ customers are asked to visit nearby locations instead.",
+    "choices": {
+      "A": "so",
+      "B": "whereas",
+      "C": "or",
+      "D": "even"
+    },
+    "answer": "A",
+    "explanation_th": "เป็นประโยคเหตุ–ผล จึงใช้ so เชื่อมสองประโยค"
+  },
+  {
+    "id": 63,
+    "question": "Spart-Gyms is advertising on television to ensure that the grand opening of its new athletics facility is widely ________.",
+    "choices": {
+      "A": "publicity",
+      "B": "publicizing",
+      "C": "public",
+      "D": "publicized"
+    },
+    "answer": "D",
+    "explanation_th": "เป็น passive voice (is widely + past participle) จึงใช้ publicized"
+  },
+  {
+    "id": 64,
+    "question": "After the marketing convention in Seychelles concludes, Mr. Stevens' staff is ________ to go on a weeklong vacation.",
+    "choices": {
+      "A": "like",
+      "B": "likely",
+      "C": "liked",
+      "D": "liking"
+    },
+    "answer": "B",
+    "explanation_th": "โครงสร้าง be + adjective + to V ใช้ likely แปลว่า มีแนวโน้ม"
+  },
+  {
+    "id": 65,
+    "question": "The Maritime Museum is requesting donations from local businesses to ________ an upcoming series of educational lectures on regional history.",
+    "choices": {
+      "A": "host",
+      "B": "revise",
+      "C": "locate",
+      "D": "remind"
+    },
+    "answer": "A",
+    "explanation_th": "host หมายถึง เป็นผู้จัดกิจกรรม เหมาะกับบริบท"
+  },
+  {
+    "id": 66,
+    "question": "Improvements to the subway system and the construction of bicycle lanes ________ city residents to reduce their reliance on cars in recent years.",
+    "choices": {
+      "A": "will allow",
+      "B": "is allowing",
+      "C": "have allowed",
+      "D": "to allow"
+    },
+    "answer": "C",
+    "explanation_th": "มีคำบอกเวลา in recent years จึงใช้ present perfect"
+  },
+  {
+    "id": 67,
+    "question": "Free copies of Richard Lucas's new book will be handed out to guests ________ his photo exhibit at El Patio Museum on Monday.",
+    "choices": {
+      "A": "toward",
+      "B": "between",
+      "C": "since",
+      "D": "during"
+    },
+    "answer": "D",
+    "explanation_th": "during ใช้บอกช่วงเวลาที่เกิดเหตุการณ์"
+  },
+  {
+    "id": 68,
+    "question": "Huntington Hotel provides a wide ________ of recreational activities for its guests.",
+    "choices": {
+      "A": "varied",
+      "B": "variable",
+      "C": "vary",
+      "D": "variety"
+    },
+    "answer": "D",
+    "explanation_th": "wide ต้องขยายคำนาม จึงใช้ variety"
+  },
+  {
+    "id": 69,
+    "question": "Customers will receive points for every purchase they make, ________ they can use to buy other products sold in the store.",
+    "choices": {
+      "A": "what",
+      "B": "which",
+      "C": "these",
+      "D": "who"
+    },
+    "answer": "B",
+    "explanation_th": "เป็น non-defining relative clause ใช้ which แทน points"
+  },
+  {
+    "id": 70,
+    "question": "The planning committee representatives made a ________ decision to postpone the event.",
+    "choices": {
+      "A": "collects",
+      "B": "collection",
+      "C": "collective",
+      "D": "collectively"
+    },
+    "answer": "C",
+    "explanation_th": "decision ต้องขยายด้วย adjective จึงใช้ collective"
+  },
+  {
+    "id": 71,
+    "question": "In a report, the Energy Department offered its best ________ of future oil prices.",
+    "choices": {
+      "A": "expenses",
+      "B": "investments",
+      "C": "predictions",
+      "D": "beliefs"
+    },
+    "answer": "C",
+    "explanation_th": "พูดถึงการคาดการณ์ราคา จึงใช้ predictions"
+  },
+  {
+    "id": 72,
+    "question": "As traveling by bus can be ________, many passengers bring entertainment.",
+    "choices": {
+      "A": "diligent",
+      "B": "tedious",
+      "C": "classified",
+      "D": "thoughtful"
+    },
+    "answer": "B",
+    "explanation_th": "tedious แปลว่า น่าเบื่อ เหมาะกับการเดินทางนาน"
+  },
+  {
+    "id": 73,
+    "question": "The opening of the warehouse was ________ scheduled for next week.",
+    "choices": {
+      "A": "currently",
+      "B": "shortly",
+      "C": "slightly",
+      "D": "originally"
+    },
+    "answer": "D",
+    "explanation_th": "originally แปลว่า โดยเดิม เหมาะกับบริบทที่มีการเลื่อน"
+  },
+  {
+    "id": 74,
+    "question": "Applicants must indicate which position they are seeking by ________ marking the appropriate box.",
+    "choices": {
+      "A": "cleared",
+      "B": "clearly",
+      "C": "clearing",
+      "D": "clearance"
+    },
+    "answer": "B",
+    "explanation_th": "ขยายกริยา marking ต้องใช้ adverb คือ clearly"
+  },
+  {
+    "id": 75,
+    "question": "Prices for certain commodities are rising as they become more ________.",
+    "choices": {
+      "A": "qualified",
+      "B": "expert",
+      "C": "scarce",
+      "D": "minor"
+    },
+    "answer": "C",
+    "explanation_th": "scarce แปลว่า ขาดแคลน ทำให้ราคาสูงขึ้น"
+  },
+  {
+    "id": 76,
+    "question": "Mr. Hale will handle all official ________ on the CEO’s behalf.",
+    "choices": {
+      "A": "correspond",
+      "B": "corresponds",
+      "C": "correspondingly",
+      "D": "correspondence"
+    },
+    "answer": "D",
+    "explanation_th": "official ต้องขยายคำนาม correspondence"
+  },
+  {
+    "id": 77,
+    "question": "The vendors at the trade fair come ________ from Europe.",
+    "choices": {
+      "A": "mostly",
+      "B": "nearly",
+      "C": "extremely",
+      "D": "promptly"
+    },
+    "answer": "A",
+    "explanation_th": "mostly ใช้บอกสัดส่วน แปลว่า ส่วนใหญ่"
+  },
+  {
+    "id": 78,
+    "question": "The bank evaluates loan applications ________ clients submit a feasibility report.",
+    "choices": {
+      "A": "as if",
+      "B": "after",
+      "C": "in that",
+      "D": "still"
+    },
+    "answer": "B",
+    "explanation_th": "after แสดงลำดับเวลา ต้องส่งรายงานก่อน"
+  },
+  {
+    "id": 79,
+    "question": "The tour bus drove ________ several notable sites.",
+    "choices": {
+      "A": "past",
+      "B": "out",
+      "C": "without",
+      "D": "up"
+    },
+    "answer": "A",
+    "explanation_th": "drive past = ขับผ่าน"
+  },
+  {
+    "id": 80,
+    "question": "Insurance will cover repair costs if ________ mount to less than $1,000.",
+    "choices": {
+      "A": "experiments",
+      "B": "accidents",
+      "C": "damages",
+      "D": "facilities"
+    },
+    "answer": "C",
+    "explanation_th": "damages หมายถึง ค่าเสียหาย ใช้เป็นประธานใน if clause"
+  },
+  {
+    "id": 81,
+    "question": "________ minimize distractions, Janzyll Incorporated discourages the personal use of telephones and the Internet while on duty.",
+    "choices": {
+      "A": "Instead",
+      "B": "Provided",
+      "C": "In an effort to",
+      "D": "So long as"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งต้นประโยคต้องเป็นวลีที่แสดงจุดประสงค์ (purpose). 'In an effort to' แปลว่า 'เพื่อที่จะพยายาม' ใช้ขยายกริยา minimize ได้ถูกต้อง"
+  },
+  {
+    "id": 82,
+    "question": "The Simon Pillars Foundation is a global organization of architects ________ to building free homes for underprivileged families.",
+    "choices": {
+      "A": "installed",
+      "B": "dedicated",
+      "C": "distributed",
+      "D": "generated"
+    },
+    "answer": "B",
+    "explanation_th": "เป็น participial phrase ขยาย organization โดย 'dedicated to' เป็นสำนวนหมายถึง 'อุทิศให้กับ' และต้องตามด้วย V-ing"
+  },
+  {
+    "id": 83,
+    "question": "The group was very pleased with the cruise arranged by Stellar Travel, with many saying that it was the most ________ of holidays they had ever been on.",
+    "choices": {
+      "A": "memorable",
+      "B": "memorize",
+      "C": "memory",
+      "D": "memorably"
+    },
+    "answer": "A",
+    "explanation_th": "หลัง 'the most' ต้องตามด้วย adjective เพื่อขยายคำนาม holidays จึงใช้ memorable แปลว่า 'น่าจดจำ'"
+  },
+  {
+    "id": 84,
+    "question": "After working in London for five years, Ms. Shatya had trouble ________ to the climate in her home country of Malaysia.",
+    "choices": {
+      "A": "readjust",
+      "B": "readjusts",
+      "C": "readjustments",
+      "D": "readjusting"
+    },
+    "answer": "D",
+    "explanation_th": "โครงสร้าง 'have trouble + V-ing' ต้องใช้ gerund จึงเลือก readjusting"
+  },
+  {
+    "id": 85,
+    "question": "Unless Kempley Telecom is ________ told to cancel a subscription, it will continue to charge users the regular monthly fee.",
+    "choices": {
+      "A": "supposedly",
+      "B": "explicitly",
+      "C": "alternately",
+      "D": "consecutively"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยาย told ในรูป passive voice โดย explicitly แปลว่า 'อย่างชัดเจน' เหมาะกับบริบทมากที่สุด"
+  },
+  {
+    "id": 86,
+    "question": "Motivated by the chance to earn a large bonus, Carver Properties' sales team ________ to meet its annual quota.",
+    "choices": {
+      "A": "eliminated",
+      "B": "strived",
+      "C": "climbed",
+      "D": "outlined"
+    },
+    "answer": "B",
+    "explanation_th": "ประโยคหลักต้องการกริยาที่แสดงความพยายาม 'strive to' แปลว่า 'มุ่งมั่นพยายาม' จึงเหมาะสมที่สุด"
+  },
+  {
+    "id": 87,
+    "question": "A special recognition award was presented to Dane Evans, ________ him for his many years of service on the police force.",
+    "choices": {
+      "A": "honorable",
+      "B": "honored",
+      "C": "honors",
+      "D": "honoring"
+    },
+    "answer": "D",
+    "explanation_th": "เป็น reduced relative / participial phrase ใช้ present participle (V-ing) เพื่อขยายความหมายของ award จึงใช้ honoring"
+  },
+  {
+    "id": 88,
+    "question": "The Traffic Bureau ________ the new regulations to protect pedestrians and motorists from road accidents at night.",
+    "choices": {
+      "A": "gathered",
+      "B": "convinced",
+      "C": "implemented",
+      "D": "channeled"
+    },
+    "answer": "C",
+    "explanation_th": "ต้องการกริยาที่ใช้กับ regulations โดยตรง 'implement regulations' แปลว่า 'บังคับใช้กฎระเบียบ'"
+  },
+  {
+    "id": 89,
+    "question": "The Hotel Duvarney is committed to providing ________ of its guests with a pleasant and comfortable stay.",
+    "choices": {
+      "A": "each",
+      "B": "whose",
+      "C": "whatever",
+      "D": "quite"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น determiner ขยาย guests โดย each แปลว่า 'ทุกคน' ใช้ได้ถูกต้องตามโครงสร้าง"
+  },
+  {
+    "id": 90,
+    "question": "The Labor Relations Commission is conducting thorough ________ into claims that some employees at the Hartford Company are being treated unfairly.",
+    "choices": {
+      "A": "investigations",
+      "B": "interpretations",
+      "C": "conditions",
+      "D": "interactions"
+    },
+    "answer": "A",
+    "explanation_th": "สำนวน 'conduct investigations into' ใช้เมื่อตรวจสอบข้อกล่าวหา จึงต้องเป็น investigations"
+  },
+  {
+    "id": 91,
+    "question": "Free copies of Richard Lucas's new book, Lens Explorer, will be handed out to guests ________ his photo exhibit at El Patio Museum on Monday.",
+    "choices": {
+      "A": "toward",
+      "B": "between",
+      "C": "since",
+      "D": "during"
+    },
+    "answer": "D",
+    "explanation_th": "during ใช้กับช่วงเวลา/เหตุการณ์ เหมาะกับการแจกของในระหว่างงานนิทรรศการ"
+  },
+  {
+    "id": 92,
+    "question": "Huntington Hotel provides a wide ________ of recreational activities for its guests, including water sports and sightseeing tours.",
+    "choices": {
+      "A": "varied",
+      "B": "variable",
+      "C": "vary",
+      "D": "variety"
+    },
+    "answer": "D",
+    "explanation_th": "โครงสร้าง wide + noun + of ใช้คำนาม variety แปลว่า ความหลากหลาย"
+  },
+  {
+    "id": 93,
+    "question": "The planning committee representatives made a ________ decision to postpone the event until the end of the month.",
+    "choices": {
+      "A": "collects",
+      "B": "collection",
+      "C": "collective",
+      "D": "collectively"
+    },
+    "answer": "C",
+    "explanation_th": "ต้องการ adjective ขยาย decision คำว่า collective แปลว่า ร่วมกัน"
+  },
+  {
+    "id": 94,
+    "question": "Emily introduced ________ before starting the interview for the management job.",
+    "choices": {
+      "A": "she",
+      "B": "herself",
+      "C": "hers",
+      "D": "her"
+    },
+    "answer": "B",
+    "explanation_th": "ใช้ reflexive pronoun เพราะประธานกับกรรมคือคนเดียวกัน (introduce herself)"
+  },
+  {
+    "id": 95,
+    "question": "________ to the e-mail from the supervisor as soon as possible and ask questions if anything is unclear.",
+    "choices": {
+      "A": "Response",
+      "B": "Responding",
+      "C": "Respond",
+      "D": "Responds"
+    },
+    "answer": "C",
+    "explanation_th": "เป็นประโยคคำสั่ง (Imperative sentence) ต้องใช้ verb ช่อง 1"
+  },
+  {
+    "id": 96,
+    "question": "The ________ of the retreat was to allow all of the employees to bond with one another.",
+    "choices": {
+      "A": "measure",
+      "B": "convention",
+      "C": "scheme",
+      "D": "purpose"
+    },
+    "answer": "D",
+    "explanation_th": "purpose แปลว่า จุดประสงค์ เหมาะกับโครงสร้าง the purpose of"
+  },
+  {
+    "id": 97,
+    "question": "The wildlife preserve was created by the Florida Nature Commission to ________ the state's endangered species.",
+    "choices": {
+      "A": "protect",
+      "B": "protection",
+      "C": "protective",
+      "D": "protecting"
+    },
+    "answer": "A",
+    "explanation_th": "to + verb infinitive → ต้องเป็น verb ช่อง 1"
+  },
+  {
+    "id": 98,
+    "question": "Staff members with ________ engagements need not feel obliged to attend next week's field trip.",
+    "choices": {
+      "A": "prior",
+      "B": "timely",
+      "C": "late",
+      "D": "old"
+    },
+    "answer": "A",
+    "explanation_th": "prior engagements = การนัดหมายที่มีอยู่ก่อนแล้ว (collocation)"
+  },
+  {
+    "id": 99,
+    "question": "The building's new tenants ________ in the next couple of days, so the staff is getting everything ready.",
+    "choices": {
+      "A": "to arrive",
+      "B": "have arrived",
+      "C": "are arriving",
+      "D": "arrival"
+    },
+    "answer": "C",
+    "explanation_th": "ใช้ present continuous แทน future plan ที่กำลังจะเกิดขึ้น"
+  },
+  {
+    "id": 100,
+    "question": "The banquet hall was ________ decorated for the fund-raising gala on June 11.",
+    "choices": {
+      "A": "elaborated",
+      "B": "elaborately",
+      "C": "elaborate",
+      "D": "elaborator"
+    },
+    "answer": "B",
+    "explanation_th": "ต้องใช้ adverb มาขยาย verb (decorated)"
+  },
+  {
+    "id": 101,
+    "question": "The Whitby Town Council recently prepared a brochure recommending ways that residents can play an ________ role in the community.",
+    "choices": {
+      "A": "activate",
+      "B": "active",
+      "C": "action",
+      "D": "activity"
+    },
+    "answer": "B",
+    "explanation_th": "active role เป็น collocation ที่ใช้จริง"
+  },
+  {
+    "id": 102,
+    "question": "Ms. Johnson ________ a feasible solution to the customer's network problem.",
+    "choices": {
+      "A": "came up with",
+      "B": "dropped by",
+      "C": "looked in on",
+      "D": "ran out of"
+    },
+    "answer": "A",
+    "explanation_th": "come up with = คิดวิธีแก้ปัญหาขึ้นมา"
+  },
+  {
+    "id": 103,
+    "question": "The human resources department is ________ pressure to find a replacement for the senior accountant.",
+    "choices": {
+      "A": "within",
+      "B": "through",
+      "C": "under",
+      "D": "among"
+    },
+    "answer": "C",
+    "explanation_th": "under pressure เป็นสำนวนที่ใช้ถูกต้อง"
+  },
+  {
+    "id": 104,
+    "question": "BelTrax has ________ ranked as one of the top providers of marketing research since its foundation seven years ago.",
+    "choices": {
+      "A": "conveniently",
+      "B": "temporarily",
+      "C": "consistently",
+      "D": "wishfully"
+    },
+    "answer": "C",
+    "explanation_th": "ประโยคใช้ present perfect (has ranked) และมี since แสดงความต่อเนื่องในอดีตถึงปัจจุบัน จึงต้องใช้ adverb ที่แปลว่า 'อย่างสม่ำเสมอ' คือ consistently"
+  },
+  {
+    "id": 105,
+    "question": "Mansfield Chemical built an extension that ________ additional space for the newly purchased machinery.",
+    "choices": {
+      "A": "will have furnished",
+      "B": "would furnish",
+      "C": "had furnished",
+      "D": "to furnish"
+    },
+    "answer": "B",
+    "explanation_th": "เป็น relative clause ขยาย extension และใช้โครงสร้าง would + verb เพื่อบอกผลลัพธ์ที่ตามมาในอดีต"
+  },
+  {
+    "id": 106,
+    "question": "As the argument raised at the last meeting was on a ________ point, it did not affect the proposal's overall plan.",
+    "choices": {
+      "A": "defensive",
+      "B": "creative",
+      "C": "minor",
+      "D": "critical"
+    },
+    "answer": "C",
+    "explanation_th": "บริบทบอกว่าไม่กระทบแผนโดยรวม แสดงว่าเป็นประเด็นเล็กน้อย จึงใช้ minor"
+  },
+  {
+    "id": 107,
+    "question": "________ who still wish to submit applications after the deadline must pay a $45 late fee in order to be considered.",
+    "choices": {
+      "A": "Anyone",
+      "B": "Those",
+      "C": "Though",
+      "D": "Seldom"
+    },
+    "answer": "B",
+    "explanation_th": "Those ใช้แทนกลุ่มคนและตามด้วย relative clause (who still wish...) ได้ถูกต้อง"
+  },
+  {
+    "id": 108,
+    "question": "Everyone at Hammond Construction, Inc. was surprised to find out that the year's greatest cost-saving measure was ________ by an intern.",
+    "choices": {
+      "A": "attracted",
+      "B": "reserved",
+      "C": "continued",
+      "D": "suggested"
+    },
+    "answer": "D",
+    "explanation_th": "โครงสร้าง passive voice (was + V3) และความหมายสอดคล้องกับ measure คือ suggested"
+  },
+  {
+    "id": 109,
+    "question": "Upon his retirement, Mr. Ross was highly commended for his vital contributions during the company's ________ years.",
+    "choices": {
+      "A": "formed",
+      "B": "formation",
+      "C": "formative",
+      "D": "form"
+    },
+    "answer": "C",
+    "explanation_th": "formative เป็น adjective แปลว่า ช่วงก่อร่างสร้างตัว ใช้ขยาย years ได้ถูกต้อง"
+  },
+  {
+    "id": 110,
+    "question": "Ms. Waddill provided a few members of her department with an ________ covering the key points of the CEO's speech.",
+    "choices": {
+      "A": "objection",
+      "B": "expansion",
+      "C": "overview",
+      "D": "experience"
+    },
+    "answer": "C",
+    "explanation_th": "overview แปลว่า ภาพรวม เหมาะกับการสรุปสาระสำคัญของสุนทรพจน์"
+  },
+  {
+    "id": 111,
+    "question": "The doubts among investors ________ the company's ability to expand in the coming year led to a steep decline in the stock's price.",
+    "choices": {
+      "A": "behind",
+      "B": "from",
+      "C": "regarding",
+      "D": "across"
+    },
+    "answer": "C",
+    "explanation_th": "regarding เป็น preposition แปลว่า เกี่ยวกับ ใช้เชื่อม doubts กับ ability ได้ถูกต้อง"
+  },
+  {
+    "id": 112,
+    "question": "________ at the Latipa Film Festival increased by nearly 30 percent this year thanks to an online marketing campaign.",
+    "choices": {
+      "A": "Attend",
+      "B": "Attendee",
+      "C": "Attendant",
+      "D": "Attendance"
+    },
+    "answer": "D",
+    "explanation_th": "Attendance เป็นคำนามนับไม่ได้ หมายถึง จำนวนผู้เข้าร่วม เหมาะกับกริยา increased"
+  },
+  {
+    "id": 113,
+    "question": "During the summer, rooms at the Marigold Hotel are always fully booked ________ the large size of the facility.",
+    "choices": {
+      "A": "thereby",
+      "B": "even though",
+      "C": "aside from",
+      "D": "notwithstanding"
+    },
+    "answer": "D",
+    "explanation_th": "notwithstanding แปลว่า ถึงแม้ว่า ใช้เป็น preposition แสดงความขัดแย้งของเหตุผล"
+  },
+  {
+    "id": 114,
+    "question": "All employees need a written ________ from the manager to access the office during off-hours.",
+    "choices": {
+      "A": "permit",
+      "B": "permissive",
+      "C": "permits",
+      "D": "permissively"
+    },
+    "answer": "A",
+    "explanation_th": "permit เป็นคำนามเอกพจน์ หมายถึง ใบอนุญาต สอดคล้องกับ article a"
+  },
+  {
+    "id": 115,
+    "question": "Since the trainees were having difficulty following the instruction manual, the trainer decided to create a ________ version.",
+    "choices": {
+      "A": "simplified",
+      "B": "similar",
+      "C": "controversial",
+      "D": "contradictory"
+    },
+    "answer": "A",
+    "explanation_th": "simplified แปลว่า ทำให้ง่ายขึ้น เหมาะกับการแก้ปัญหาคู่มือที่เข้าใจยาก"
+  },
+  {
+    "id": 116,
+    "question": "HGS Company was awarded the construction contract as it had a ________ bid than any of the other competing firms.",
+    "choices": {
+      "A": "worthiest",
+      "B": "worth",
+      "C": "worthier",
+      "D": "worthy"
+    },
+    "answer": "C",
+    "explanation_th": "มีคำว่า than จึงต้องใช้ comparative adjective คือ worthier"
+  },
+  {
+    "id": 117,
+    "question": "Ms. Nissim, the founder of Hartwell Industries, will ________ a talk on effective sales strategies at the marketing convention.",
+    "choices": {
+      "A": "deliver",
+      "B": "register",
+      "C": "showcase",
+      "D": "imply"
+    },
+    "answer": "A",
+    "explanation_th": "deliver a talk เป็น collocation ที่ถูกต้อง หมายถึง การบรรยาย"
+  },
+  {
+    "id": 118,
+    "question": "Many people have succeeded in reducing household waste by buying fewer ________ products.",
+    "choices": {
+      "A": "basic",
+      "B": "decisive",
+      "C": "effective",
+      "D": "disposable"
+    },
+    "answer": "D",
+    "explanation_th": "disposable products คือสินค้าที่ใช้แล้วทิ้ง สอดคล้องกับการลดขยะ"
+  },
+  {
+    "id": 119,
+    "question": "The next work of art for sale ________ one of the finest paintings ever exhibited at the Cole Morton Museum.",
+    "choices": {
+      "A": "has considered",
+      "B": "is considered",
+      "C": "is considering",
+      "D": "considered"
+    },
+    "answer": "B",
+    "explanation_th": "ต้องใช้ passive voice (is considered) เพราะประธานเป็นสิ่งของ"
+  },
+  {
+    "id": 120,
+    "question": "The tenor received widespread ________ for his superb performances at the annual opera festival.",
+    "choices": {
+      "A": "criticism",
+      "B": "persuasion",
+      "C": "deliberation",
+      "D": "recognition"
+    },
+    "answer": "D",
+    "explanation_th": "received recognition แปลว่า ได้รับการยอมรับ เหมาะกับบริบทเชิงบวก"
+  },
+  {
+    "id": 121,
+    "question": "________ having television stations across the state, the American Media Corporation owns several magazines and newspapers.",
+    "choices": {
+      "A": "Besides",
+      "B": "Rather",
+      "C": "Among",
+      "D": "Along"
+    },
+    "answer": "A",
+    "explanation_th": "Besides ใช้ตามด้วย V-ing เพื่อแสดงความหมายว่า นอกจาก…แล้ว ยัง…"
+  },
+  {
+    "id": 122,
+    "question": "Delegates from the industry's most widely ________ social media marketing firms will speak at next week's summit.",
+    "choices": {
+      "A": "respectful",
+      "B": "respecting",
+      "C": "respected",
+      "D": "respective"
+    },
+    "answer": "C",
+    "explanation_th": "respected เป็น past participle ใช้เป็น adjective แปลว่า ได้รับการยอมรับ"
+  },
+  {
+    "id": 123,
+    "question": "TNP Tech will allow users to download its new software for free until September but will start charging for it ________.",
+    "choices": {
+      "A": "since",
+      "B": "thereafter",
+      "C": "consequently",
+      "D": "now"
+    },
+    "answer": "B",
+    "explanation_th": "thereafter แปลว่า หลังจากนั้น ใช้เชื่อมเหตุการณ์ตามลำดับเวลา"
+  },
+  {
+    "id": 124,
+    "question": "The departmental restructuring will be discussed at the ________ monthly meeting.",
+    "choices": {
+      "A": "next",
+      "B": "always",
+      "C": "soon",
+      "D": "like"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งหน้าคำว่า monthly meeting ต้องเป็นคำที่ขยายคำนามได้ และความหมายสอดคล้องกับบริบทการประชุมครั้งถัดไป จึงใช้ next"
+  },
+  {
+    "id": 125,
+    "question": "To keep ________ park beautiful, please place your nonrecyclables in the available trash cans.",
+    "choices": {
+      "A": "our",
+      "B": "we",
+      "C": "us",
+      "D": "ours"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งหน้าคำนาม park ต้องใช้ possessive adjective แสดงความเป็นเจ้าของ จึงใช้ our"
+  },
+  {
+    "id": 126,
+    "question": "Mr. Hardin ________ additional images of the office building he is interested in leasing.",
+    "choices": {
+      "A": "informed",
+      "B": "asked",
+      "C": "advised",
+      "D": "requested"
+    },
+    "answer": "D",
+    "explanation_th": "ประโยคหลักต้องการกริยาที่ใช้กับสิ่งของ (additional images) โดยตรง กริยา requested ใช้ได้ถูกต้องที่สุด"
+  },
+  {
+    "id": 127,
+    "question": "A team of agricultural experts will be brought ________ to try to improve crop harvests.",
+    "choices": {
+      "A": "because",
+      "B": "either",
+      "C": "between",
+      "D": "together"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยาย will be brought และความหมายต้องการสื่อว่าถูกนำมารวมกัน จึงใช้ together"
+  },
+  {
+    "id": 128,
+    "question": "The board of Galaxipharm ________ Mr. Kwon's successor at yesterday's meeting.",
+    "choices": {
+      "A": "named",
+      "B": "granted",
+      "C": "founded",
+      "D": "proved"
+    },
+    "answer": "A",
+    "explanation_th": "สำนวน named someone as successor แปลว่า แต่งตั้งผู้สืบทอด เหมาะสมกับบริบทการประชุมคณะกรรมการ"
+  },
+  {
+    "id": 129,
+    "question": "If your parking permit is damaged, bring it to the entrance station for a ________.",
+    "choices": {
+      "A": "replacement",
+      "B": "replacing",
+      "C": "replace",
+      "D": "replaces"
+    },
+    "answer": "A",
+    "explanation_th": "หลัง article a ต้องตามด้วยคำนาม และ replacement เป็นคำนามที่สื่อถึงการเปลี่ยนใหม่"
+  },
+  {
+    "id": 130,
+    "question": "Mr. Ahmad decided to reserve a private room for the awards dinner ________ the restaurant was noisy.",
+    "choices": {
+      "A": "rather than",
+      "B": "in case",
+      "C": "such as",
+      "D": "unless"
+    },
+    "answer": "B",
+    "explanation_th": "in case ใช้เชื่อมเหตุผลเชิงเผื่อกรณีที่อาจเกิดขึ้น เหมาะกับบริบทว่าร้านอาหารอาจมีเสียงดัง"
+  },
+  {
+    "id": 131,
+    "question": "Ms. Jones has provided a ________ estimate of the costs of expanding distribution statewide.",
+    "choices": {
+      "A": "conserve",
+      "B": "conserves",
+      "C": "conservative",
+      "D": "conservatively"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งหน้าคำนาม estimate ต้องใช้ adjective และ conservative แปลว่า ประเมินอย่างระมัดระวัง"
+  },
+  {
+    "id": 132,
+    "question": "Each quarter, Acaba Exports sets ________ sales goals for its staff.",
+    "choices": {
+      "A": "compact",
+      "B": "wealthy",
+      "C": "faithful",
+      "D": "realistic"
+    },
+    "answer": "D",
+    "explanation_th": "realistic เป็น adjective ที่ใช้กับ sales goals ได้เหมาะสมที่สุด แปลว่า เป้าหมายที่เป็นไปได้จริง"
+  },
+  {
+    "id": 133,
+    "question": "Ms. Garcia was delighted to receive ________ that her company soon will be featured in the In Town Times magazine.",
+    "choices": {
+      "A": "notify",
+      "B": "notification",
+      "C": "notifying",
+      "D": "notifies"
+    },
+    "answer": "B",
+    "explanation_th": "หลังคำกริยา receive ต้องตามด้วยคำนาม และ notification เป็นคำนามที่สื่อถึงการแจ้งข่าว"
+  },
+  {
+    "id": 134,
+    "question": "Children under five years of age are eligible ________ free vision tests.",
+    "choices": {
+      "A": "over",
+      "B": "down",
+      "C": "for",
+      "D": "out"
+    },
+    "answer": "C",
+    "explanation_th": "คำว่า eligible ต้องใช้คู่กับบุพบท for เสมอ (eligible for + noun) แปลว่า มีสิทธิได้รับ"
+  },
+  {
+    "id": 135,
+    "question": "Drivers on the Partan Expressway are reminded to drive ________ throughout July because of the ongoing construction work.",
+    "choices": {
+      "A": "caution",
+      "B": "cautiously",
+      "C": "cautious",
+      "D": "cautiousness"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งว่างขยายกริยา drive จึงต้องใช้ adverb โดย cautiously แปลว่า อย่างระมัดระวัง"
+  },
+  {
+    "id": 136,
+    "question": "The committee will resume its weekly meetings ________ Ms. Cheon returns from Scotland on September 17.",
+    "choices": {
+      "A": "that",
+      "B": "once",
+      "C": "as well",
+      "D": "then"
+    },
+    "answer": "B",
+    "explanation_th": "ต้องใช้คำเชื่อมแสดงเวลา once แปลว่า เมื่อ ซึ่งใช้เชื่อมสองประโยคได้ถูกต้องตามบริบท"
+  },
+  {
+    "id": 137,
+    "question": "The ________ initiative aims to provide public transportation for commuters living in the outer suburbs.",
+    "choices": {
+      "A": "proposed",
+      "B": "proposing",
+      "C": "proposal",
+      "D": "propose"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำคุณศัพท์ขยาย initiative โดย proposed แปลว่า ที่ถูกเสนอแล้ว"
+  },
+  {
+    "id": 138,
+    "question": "Yesterday's storm ________ interrupted the services of the Duddula, Inc., satellite communications system.",
+    "choices": {
+      "A": "annually",
+      "B": "anytime",
+      "C": "whenever",
+      "D": "temporarily"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งว่างขยายกริยา interrupted จึงต้องเป็น adverb โดย temporarily แปลว่า ชั่วคราว"
+  },
+  {
+    "id": 139,
+    "question": "Even though Cabrera Pictures and Marcella Images make very different films, ________ are successful movie studios.",
+    "choices": {
+      "A": "several",
+      "B": "everybody",
+      "C": "some",
+      "D": "both"
+    },
+    "answer": "D",
+    "explanation_th": "กล่าวถึงบริษัทสองแห่ง จึงใช้ both ซึ่งหมายถึง ทั้งสอง"
+  },
+  {
+    "id": 140,
+    "question": "________ of tasks can make a manager's job easier and help other employees learn new skills.",
+    "choices": {
+      "A": "Reputation",
+      "B": "Foundation",
+      "C": "Delegation",
+      "D": "Permission"
+    },
+    "answer": "C",
+    "explanation_th": "Delegation of tasks เป็นสำนวนที่ใช้จริง หมายถึง การมอบหมายงาน ซึ่งสอดคล้องกับบริบท"
+  },
+  {
+    "id": 141,
+    "question": "Proceeds from the sale of Delcrest Corporation were equally ________ among the founder's three daughters.",
+    "choices": {
+      "A": "divisions",
+      "B": "dividing",
+      "C": "divide",
+      "D": "divided"
+    },
+    "answer": "D",
+    "explanation_th": "โครงสร้างเป็น passive voice (were + past participle) จึงต้องใช้ divided"
+  },
+  {
+    "id": 142,
+    "question": "________ higher than average ticket prices, every performance of Aiden North's new play is sold out for the next six months.",
+    "choices": {
+      "A": "Throughout",
+      "B": "Except for",
+      "C": "Despite",
+      "D": "Prior to"
+    },
+    "answer": "C",
+    "explanation_th": "Despite เป็นบุพบทที่ใช้ตามด้วย noun phrase เพื่อแสดงความขัดแย้ง แปลว่า แม้ว่า"
+  },
+  {
+    "id": 143,
+    "question": "Ricardo Sosa, the executive chef at Restaurant Ninal, responds to guests' suggestions __________.",
+    "choices": {
+      "A": "respect",
+      "B": "respects",
+      "C": "respectfully",
+      "D": "respected"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งว่างต้องเป็น adverb เพื่อขยาย verb responds คำที่เป็น adverb มีเพียง respectfully"
+  },
+  {
+    "id": 144,
+    "question": "Mr. Koster is negotiating the __________ of the new contract with Arban, Inc.",
+    "choices": {
+      "A": "scope",
+      "B": "turn",
+      "C": "grip",
+      "D": "drive"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งหลัง article the และหน้าวลีบุพบท of ต้องเป็นคำนาม โดย scope แปลว่า ขอบเขต เหมาะสมกับบริบทการเจรจาสัญญา"
+  },
+  {
+    "id": 145,
+    "question": "The equipment-use guidelines __________ on our internal corporate Web site.",
+    "choices": {
+      "A": "may find",
+      "B": "can be found",
+      "C": "have found",
+      "D": "have to find"
+    },
+    "answer": "B",
+    "explanation_th": "ประโยคต้องใช้ main verb ในรูป passive voice เพื่อบอกว่าแนวทางถูกพบได้บนเว็บไซต์ จึงใช้ can be found"
+  },
+  {
+    "id": 146,
+    "question": "Professor Han created spreadsheets to calculate the farm's irrigation needs __________.",
+    "choices": {
+      "A": "dominantly",
+      "B": "precisely",
+      "C": "relatively",
+      "D": "widely"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งว่างเป็น adverb ขยาย to calculate โดย precisely (อย่างแม่นยำ) ให้ความหมายเหมาะสมที่สุด"
+  },
+  {
+    "id": 147,
+    "question": "For hiring purposes, five years of professional experience is __________ to having achieved certification.",
+    "choices": {
+      "A": "reasonable",
+      "B": "appropriate",
+      "C": "equivalent",
+      "D": "significant"
+    },
+    "answer": "C",
+    "explanation_th": "หลัง verb to be (is) ต้องเป็น adjective และ equivalent แปลว่า เทียบเท่า เหมาะกับโครงสร้าง is equivalent to"
+  },
+  {
+    "id": 148,
+    "question": "South Regent Aviation is adopting measures to reduce fuel expenses by __________ cargo loads.",
+    "choices": {
+      "A": "light",
+      "B": "lighten",
+      "C": "lightly",
+      "D": "lightening"
+    },
+    "answer": "D",
+    "explanation_th": "หลัง preposition by ต้องตามด้วย noun หรือ gerund (V-ing) โดย lightening แปลว่า การลดน้ำหนัก"
+  },
+  {
+    "id": 149,
+    "question": "__________ the most challenging aspect of accepting a new position is negotiating a salary that is both fair and satisfying.",
+    "choices": {
+      "A": "Perhaps",
+      "B": "Outside",
+      "C": "Every",
+      "D": "While"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งต้นประโยคต้องเป็น adverb เพื่อขยายทั้งประโยค คำว่า Perhaps แปลว่า บางที เหมาะสมที่สุด"
+  },
+  {
+    "id": 150,
+    "question": "Complaints about its new line of kitchen appliances led Loxevo, Inc., to adopt higher __________ for assessing quality.",
+    "choices": {
+      "A": "standards",
+      "B": "features",
+      "C": "risks",
+      "D": "institutions"
+    },
+    "answer": "A",
+    "explanation_th": "หลัง adjective higher ต้องเป็น noun โดย standards แปลว่า มาตรฐาน เหมาะกับบริบทการประเมินคุณภาพ"
+  },
+  {
+    "id": 151,
+    "question": "The chief engineer noted that constructing another bridge would be more __________ than repairing the existing structure.",
+    "choices": {
+      "A": "economy",
+      "B": "economics",
+      "C": "economically",
+      "D": "economical"
+    },
+    "answer": "D",
+    "explanation_th": "โครงสร้าง more ___ than ต้องใช้ adjective เพื่อเปรียบเทียบ โดย economical แปลว่า ประหยัด"
+  },
+  {
+    "id": 152,
+    "question": "Jansen Bus Company drivers are expected to complete regular trainings __________ maintaining their state licenses.",
+    "choices": {
+      "A": "in addition to",
+      "B": "according to",
+      "C": "inside",
+      "D": "within"
+    },
+    "answer": "A",
+    "explanation_th": "ต้องใช้ preposition เชื่อมประโยคกับ gerund phrase โดย in addition to แปลว่า นอกจาก"
+  },
+  {
+    "id": 153,
+    "question": "Ms. DeSoto __________ all employees to come to last week's budget meeting even though only officers were obligated to attend.",
+    "choices": {
+      "A": "to have urged",
+      "B": "had urged",
+      "C": "will have urged",
+      "D": "was urged"
+    },
+    "answer": "B",
+    "explanation_th": "ประโยคหลักต้องการ main verb ใน past perfect เพื่อบอกการกระทำที่เกิดก่อนเหตุการณ์อื่น จึงใช้ had urged"
+  },
+  {
+    "question": "The City of Clarkston requires that retail outlets obtain business licenses in order to ________ in commerce.",
+    "choices": {
+      "A": "attain",
+      "B": "engage",
+      "C": "permit",
+      "D": "emerge"
+    },
+    "answer": "B",
+    "explanation_th": "โครงสร้าง in order to + verb ช่องที่ 1 และสำนวน engage in commerce แปลว่า ดำเนินธุรกิจ",
+    "id": 154
+  },
+  {
+    "question": "Danika Incorporated has promised substantial bonuses to employees who ________ in a minimum of 100 new customers this year.",
+    "choices": {
+      "A": "bring",
+      "B": "brings",
+      "C": "bringing",
+      "D": "to bring"
+    },
+    "answer": "A",
+    "explanation_th": "เป็น relative clause (who + verb) ต้องใช้ verb ช่องที่ 1 ให้สอดคล้องกับ employees (พหูพจน์)",
+    "id": 155
+  },
+  {
+    "question": "________ the mayor but all of the members of the city council attended the New Year's celebrations at the city hall.",
+    "choices": {
+      "A": "As if",
+      "B": "Rather than",
+      "C": "Not only",
+      "D": "So long as"
+    },
+    "answer": "C",
+    "explanation_th": "ใช้โครงสร้าง correlative conjunction: Not only ... but (also) ...",
+    "id": 156
+  },
+  {
+    "question": "Despite its vast assortment of attractive new features, Belta's latest smartphone is ________ priced compared to similar items produced by competitors.",
+    "choices": {
+      "A": "reason",
+      "B": "reasonable",
+      "C": "reasonably",
+      "D": "reasoned"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb เพื่อขยายคำว่า priced จึงใช้ reasonably",
+    "id": 157
+  },
+  {
+    "question": "At the end of the concert, audience members ________ with excitement when the band agreed to perform two additional songs.",
+    "choices": {
+      "A": "displayed",
+      "B": "indicated",
+      "C": "reacted",
+      "D": "countered"
+    },
+    "answer": "C",
+    "explanation_th": "สำนวน reacted with excitement ใช้ถูกต้องตามความหมายและบริบท",
+    "id": 158
+  },
+  {
+    "question": "Passengers must confirm ________ flights at least 72 hours prior to the scheduled time of departure.",
+    "choices": {
+      "A": "their",
+      "B": "them",
+      "C": "theirs",
+      "D": "themselves"
+    },
+    "answer": "A",
+    "explanation_th": "ต้องใช้ possessive adjective ขยายคำนาม flights จึงใช้ their",
+    "id": 159
+  },
+  {
+    "question": "________ the money earned from its most recent promotion, Health-Ease Beverages expanded its product line of organic fruit drinks.",
+    "choices": {
+      "A": "Apart from",
+      "B": "With",
+      "C": "After",
+      "D": "If only"
+    },
+    "answer": "B",
+    "explanation_th": "ใช้ with + noun phrase เพื่อแสดงทรัพยากรหรือปัจจัยที่ใช้ในการกระทำ",
+    "id": 160
+  },
+  {
+    "question": "As part of the advertising campaign, an article with a very ________ description of the Ark Restaurant will be published in a food magazine.",
+    "choices": {
+      "A": "detailed",
+      "B": "stated",
+      "C": "limitless",
+      "D": "initial"
+    },
+    "answer": "A",
+    "explanation_th": "very ขยาย adjective และ detailed เหมาะกับการขยายคำนาม description",
+    "id": 161
+  },
+  {
+    "question": "The artist Vera Sheen ________ her work at the Center Gallery in Toronto later this year from September 1 to November 30.",
+    "choices": {
+      "A": "exhibiting",
+      "B": "has exhibited",
+      "C": "has been exhibited",
+      "D": "will be exhibiting"
+    },
+    "answer": "D",
+    "explanation_th": "ระบุช่วงเวลาแน่นอนในอนาคต จึงใช้ future continuous tense",
+    "id": 162
+  },
+  {
+    "question": "Staff members attending the trade fair in Miami were instructed to make ________ for accommodations and bill the company at a later date.",
+    "choices": {
+      "A": "pays",
+      "B": "paying",
+      "C": "payments",
+      "D": "to pay"
+    },
+    "answer": "C",
+    "explanation_th": "โครงสร้าง make + noun ใช้สำนวน make payments for accommodations",
+    "id": 163
+  },
+  {
+    "question": "________ the factory operates at full capacity, it will not be able to produce enough items to satisfy the client's order requirements.",
+    "choices": {
+      "A": "Overall",
+      "B": "Wherever",
+      "C": "Even if",
+      "D": "Otherwise"
+    },
+    "answer": "C",
+    "explanation_th": "ต้องการ conjunction ที่แสดงความขัดแย้งระหว่างเงื่อนไขกับผลลัพธ์ โดย Even if แปลว่า ถึงแม้ว่า เหมาะสมที่สุด",
+    "id": 164
+  },
+  {
+    "question": "Visitors to Cordera Chemicals are asked to ________ at the security desk and speak with a guard before proceeding into the building.",
+    "choices": {
+      "A": "stop",
+      "B": "reflect",
+      "C": "drop",
+      "D": "retire"
+    },
+    "answer": "A",
+    "explanation_th": "หลัง to ต้องเป็น verb ช่องที่ 1 และ stop มีความหมายว่า หยุด เพื่อทำตามขั้นตอนความปลอดภัย",
+    "id": 165
+  },
+  {
+    "question": "Summer interns are expected to perform a variety of tasks, from completing routine paperwork to ________ a hand on different research projects when needed.",
+    "choices": {
+      "A": "lend",
+      "B": "lent",
+      "C": "lending",
+      "D": "lender"
+    },
+    "answer": "C",
+    "explanation_th": "โครงสร้าง from ... to ... ต้องขนานกัน เมื่อ from ตามด้วย gerund (completing) ดังนั้น to ต้องตามด้วย gerund เช่นกัน คือ lending",
+    "id": 166
+  },
+  {
+    "question": "The lineup of speakers ________ by organizers to appear at this month's lecture series has been modified.",
+    "choices": {
+      "A": "inviting",
+      "B": "invited",
+      "C": "will invite",
+      "D": "has been invited"
+    },
+    "answer": "B",
+    "explanation_th": "เป็น reduced relative clause ที่ลดรูปจาก who were invited จึงใช้ past participle คือ invited",
+    "id": 167
+  },
+  {
+    "question": "To thank the clients who participated in the marketing study, the company sent out e-mails with ________ vouchers worth a total of $50.",
+    "choices": {
+      "A": "tolerable",
+      "B": "affordable",
+      "C": "gratified",
+      "D": "attached"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adjective ขยาย vouchers โดย attached แปลว่า แนบมาด้วย เหมาะสมกับบริบทอีเมล",
+    "id": 168
+  },
+  {
+    "question": "Had he known sooner about the opening at Gray Consulting, Michael ________ for a job there instead of at Hardwick International.",
+    "choices": {
+      "A": "applied",
+      "B": "is applying",
+      "C": "should apply",
+      "D": "would have applied"
+    },
+    "answer": "D",
+    "explanation_th": "เป็น Conditional Type 3 (if clause แบบละ if) โครงสร้างคือ Had + subject + V3 ดังนั้นประโยคหลักต้องเป็น would have + V3",
+    "id": 169
+  },
+  {
+    "question": "The junior chefs were given a test to determine how ________ they could prepare a meal using only a few ingredients.",
+    "choices": {
+      "A": "importantly",
+      "B": "sparsely",
+      "C": "totally",
+      "D": "skillfully"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยายกริยา prepare และ skillfully แปลว่า อย่างชำนาญ เหมาะกับบริบทการทำอาหาร",
+    "id": 170
+  },
+  {
+    "question": "Egypt's National History Museum seeks to preserve the country's rich cultural ________ by protecting many priceless artifacts.",
+    "choices": {
+      "A": "heritage",
+      "B": "findings",
+      "C": "scenery",
+      "D": "texture"
+    },
+    "answer": "A",
+    "explanation_th": "หลังคำว่า cultural ต้องตามด้วยคำนามที่มีความหมายสอดคล้อง โดย heritage แปลว่า มรดกทางวัฒนธรรม",
+    "id": 171
+  },
+  {
+    "question": "It took the work crew one week to repair the fence running along the ________ of Mr. Haskell's property.",
+    "choices": {
+      "A": "angle",
+      "B": "dimension",
+      "C": "border",
+      "D": "expression"
+    },
+    "answer": "C",
+    "explanation_th": "บริบทกล่าวถึงแนวรั้วของที่ดิน จึงต้องใช้คำนามที่หมายถึงแนวเขต คือ border",
+    "id": 172
+  },
+  {
+    "question": "Fiercely determined to demonstrate she was worthy of the job, Ms. Olmedo consistently worked the ________ among the newly hired personnel.",
+    "choices": {
+      "A": "harder",
+      "B": "hard",
+      "C": "hardly",
+      "D": "hardest"
+    },
+    "answer": "D",
+    "explanation_th": "มีคำว่า the และ among แสดงการเปรียบเทียบขั้นสูงสุด จึงต้องใช้ superlative adverb คือ hardest",
+    "id": 173
+  },
+  {
+    "question": "The administrative department announced that ________ the new cafeteria is built, office workers will be provided with weekly meal allowances.",
+    "choices": {
+      "A": "already",
+      "B": "likewise",
+      "C": "once",
+      "D": "still"
+    },
+    "answer": "C",
+    "explanation_th": "เป็น noun clause โดย once ใช้เป็น adverb แปลว่า 'เมื่อ' แสดงเงื่อนไขด้านเวลาได้ถูกต้อง",
+    "id": 174
+  },
+  {
+    "question": "Cottage rentals at the Devon Resort are typically sold out by early spring and ________ difficult to book by the time summer starts in June.",
+    "choices": {
+      "A": "now",
+      "B": "thus",
+      "C": "else",
+      "D": "besides"
+    },
+    "answer": "B",
+    "explanation_th": "thus เป็น adverb แปลว่า 'ดังนั้น' แสดงผลลัพธ์จากประโยคก่อนหน้าได้เหมาะสม",
+    "id": 175
+  },
+  {
+    "question": "Economists use advanced statistical methods that they believe can ________ forecast buying trends in the market.",
+    "choices": {
+      "A": "correctly",
+      "B": "previously",
+      "C": "motivationally",
+      "D": "extremely"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยาย verb forecast โดย correctly แปลว่า 'อย่างถูกต้อง'",
+    "id": 176
+  },
+  {
+    "question": "Library patrons who lose borrowed materials ________ accountable for paying the cost of replacing them.",
+    "choices": {
+      "A": "were holding",
+      "B": "has held",
+      "C": "are held",
+      "D": "will be holding"
+    },
+    "answer": "C",
+    "explanation_th": "ประโยคเป็น passive voice และประธานเป็นพหูพจน์ จึงใช้ are held",
+    "id": 177
+  },
+  {
+    "question": "According to the company timetable, the business luncheon is supposed to take place ________ 12 p.m. and 2 p.m. this coming Friday.",
+    "choices": {
+      "A": "between",
+      "B": "except",
+      "C": "during",
+      "D": "within"
+    },
+    "answer": "A",
+    "explanation_th": "between ใช้กับช่วงเวลาที่มีสองจุด คือ 12 p.m. และ 2 p.m.",
+    "id": 178
+  },
+  {
+    "question": "The Barbuda Hotel and Spa has a staff of professional performers whose sole job is to provide nightly ________ for the guests.",
+    "choices": {
+      "A": "entertains",
+      "B": "entertainers",
+      "C": "entertained",
+      "D": "entertainment"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำนาม และ entertainment แปลว่า 'ความบันเทิง' เหมาะกับบริบท",
+    "id": 179
+  },
+  {
+    "question": "Economic conditions in the country have not been ________ for Avatech to market a new computer tablet line, and so far sales have been mediocre.",
+    "choices": {
+      "A": "optimize",
+      "B": "optimal",
+      "C": "optimally",
+      "D": "optimization"
+    },
+    "answer": "B",
+    "explanation_th": "หลัง verb to be (been) ต้องตามด้วย adjective จึงใช้ optimal",
+    "id": 180
+  },
+  {
+    "question": "Financial advisors at Bishop Investment give ________ suggestions for saving money and planning budgets in everyday life.",
+    "choices": {
+      "A": "construct",
+      "B": "constructive",
+      "C": "constructing",
+      "D": "constructively"
+    },
+    "answer": "B",
+    "explanation_th": "constructive เป็น adjective ขยายคำนาม suggestions แปลว่า 'เชิงสร้างสรรค์'",
+    "id": 181
+  },
+  {
+    "question": "The short-term student exchange program is open to ________ is presently enrolled in a full-time course at Gardner University.",
+    "choices": {
+      "A": "all",
+      "B": "every",
+      "C": "whoever",
+      "D": "many"
+    },
+    "answer": "C",
+    "explanation_th": "whoever ใช้เป็น noun clause marker แปลว่า 'ใครก็ตามที่' ทำหน้าที่เป็นกรรมของ to",
+    "id": 182
+  },
+  {
+    "question": "Mr. Benning seemed ________ calm when performing at the recital last evening, but later he mentioned having felt quite nervous.",
+    "choices": {
+      "A": "hesitantly",
+      "B": "outwardly",
+      "C": "smoothly",
+      "D": "intimately"
+    },
+    "answer": "B",
+    "explanation_th": "outwardly แปลว่า 'ภายนอกดูเหมือน' สอดคล้องกับความหมายที่จริง ๆ แล้วเขารู้สึกประหม่า",
+    "id": 183
+  },
+  {
+    "question": "The new interns have been very mindful of ________ parking regulations.",
+    "choices": {
+      "A": "theirs",
+      "B": "ours",
+      "C": "our",
+      "D": "they"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งที่หายไปอยู่หลัง of และหน้าคำนาม parking regulations จึงต้องใช้ possessive adjective ขยายคำนาม คำที่ถูกต้องคือ our",
+    "id": 184
+  },
+  {
+    "question": "To help the arts center improve its programming, please indicate which aspect of the workshop was most ________.",
+    "choices": {
+      "A": "informative",
+      "B": "primary",
+      "C": "enthusiastic",
+      "D": "financial"
+    },
+    "answer": "A",
+    "explanation_th": "โครงสร้าง most + adjective ใช้เพื่อเปรียบเทียบขั้นสูงสุด คำว่า informative เหมาะกับความหมายมากที่สุด",
+    "id": 185
+  },
+  {
+    "question": "Mr. Gupta explained the ________ of the upgraded customer database to the sales team.",
+    "choices": {
+      "A": "beneficial",
+      "B": "benefits",
+      "C": "benefited",
+      "D": "benefiting"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำนาม และ benefits สอดคล้องกับโครงสร้าง the + noun + of",
+    "id": 186
+  },
+  {
+    "question": "Buses leaving the city terminal were delayed due to icy conditions ________ the roads.",
+    "choices": {
+      "A": "on",
+      "B": "out",
+      "C": "from",
+      "D": "until"
+    },
+    "answer": "A",
+    "explanation_th": "ใช้ preposition on เพื่อเชื่อม icy conditions กับคำนาม the roads",
+    "id": 187
+  },
+  {
+    "question": "If you have recently ________ a digital camera and want to learn how to use it, this course is for you.",
+    "choices": {
+      "A": "purchased",
+      "B": "purchase",
+      "C": "purchasing",
+      "D": "to purchase"
+    },
+    "answer": "A",
+    "explanation_th": "เป็นโครงสร้าง present perfect (have + past participle) จึงต้องใช้ purchased",
+    "id": 188
+  },
+  {
+    "question": "The upcoming ________ of Tantino Airport will ease congestion and modernize guest accommodations.",
+    "choices": {
+      "A": "performance",
+      "B": "supplement",
+      "C": "deadline",
+      "D": "renovation"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำนาม และ renovation เหมาะกับบริบทการปรับปรุงสนามบิน",
+    "id": 189
+  },
+  {
+    "question": "The study showed that customers aged 35 to 44 paid with a Sonoka credit card ________ than customers in any other age group.",
+    "choices": {
+      "A": "frequently",
+      "B": "frequent",
+      "C": "more frequently",
+      "D": "frequency"
+    },
+    "answer": "C",
+    "explanation_th": "โครงสร้างการเปรียบเทียบขั้นกว่าใช้ more + adverb + than จึงต้องเป็น more frequently",
+    "id": 190
+  },
+  {
+    "question": "You need to ________ a business plan before your loan application can be processed.",
+    "choices": {
+      "A": "donate",
+      "B": "request",
+      "C": "confess",
+      "D": "submit"
+    },
+    "answer": "D",
+    "explanation_th": "need to ตามด้วย verb ช่องที่ 1 และ submit เหมาะกับบริบทการยื่นเอกสาร",
+    "id": 191
+  },
+  {
+    "question": "The hotel's ________ shuttle bus will take guests to Hong Kong's major landmarks.",
+    "choices": {
+      "A": "compliments",
+      "B": "complimentary",
+      "C": "compliment",
+      "D": "complementing"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adjective ขยาย shuttle bus และ complimentary แปลว่า ฟรี",
+    "id": 192
+  },
+  {
+    "question": "________ months of work to sell the Apton Building, the realtor finally succeeded last week.",
+    "choices": {
+      "A": "Besides",
+      "B": "After",
+      "C": "Still",
+      "D": "For"
+    },
+    "answer": "B",
+    "explanation_th": "ใช้ preposition After เชื่อมวลี months of work กับประโยคหลักได้ถูกต้องตามความหมาย",
+    "id": 193
+  },
+  {
+    "question": "We will review all four custodial-service bids and choose ________ that suits our needs.",
+    "choices": {
+      "A": "some",
+      "B": "one",
+      "C": "others",
+      "D": "either"
+    },
+    "answer": "B",
+    "explanation_th": "จากบริบทเป็นการเลือกข้อเสนอเพียงหนึ่งรายการจากทั้งหมด จึงใช้ one ซึ่งเป็น pronoun แทนคำนามเอกพจน์",
+    "id": 194
+  },
+  {
+    "question": "The client asked for ________ to the images in the advertising text.",
+    "choices": {
+      "A": "standards",
+      "B": "drawings",
+      "C": "revisions",
+      "D": "duplications"
+    },
+    "answer": "C",
+    "explanation_th": "โครงสร้าง ask for + noun และ revisions มีความหมายว่า การแก้ไข ซึ่งเหมาะกับบริบทมากที่สุด",
+    "id": 195
+  },
+  {
+    "question": "Please be advised ________ we have had to cancel your order because of a difficulty with our shipping agent.",
+    "choices": {
+      "A": "that",
+      "B": "of",
+      "C": "whether",
+      "D": "between"
+    },
+    "answer": "A",
+    "explanation_th": "ใช้ that เป็น conjunction เพื่อเชื่อมประโยคหลักกับ noun clause ที่ตามมา",
+    "id": 196
+  },
+  {
+    "question": "Tin Creek Corporation ________ that its paper towels are the most absorbent on the market.",
+    "choices": {
+      "A": "obtains",
+      "B": "competes",
+      "C": "inquires",
+      "D": "claims"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น main verb และ claims มีความหมายว่า อ้าง ซึ่งเหมาะสมกับบริบท",
+    "id": 197
+  },
+  {
+    "question": "KCLN Associates will enter into a business ________ with the contractor as soon as some of the terms are renegotiated.",
+    "choices": {
+      "A": "agreed",
+      "B": "agreement",
+      "C": "agreeable",
+      "D": "agreeing"
+    },
+    "answer": "B",
+    "explanation_th": "โครงสร้าง enter into a business + noun จึงต้องใช้ agreement ซึ่งเป็นคำนาม",
+    "id": 198
+  },
+  {
+    "question": "________ registering for online banking is not required, we strongly recommend it to all of our customers.",
+    "choices": {
+      "A": "Although",
+      "B": "Instead",
+      "C": "Regardless",
+      "D": "Despite"
+    },
+    "answer": "A",
+    "explanation_th": "Although เป็น conjunction ใช้เชื่อมประโยคที่มีความหมายขัดแย้งกันได้ถูกต้อง",
+    "id": 199
+  },
+  {
+    "question": "Viewers can easily ________ to the main character in the popular television series Autumn Mystery.",
+    "choices": {
+      "A": "related",
+      "B": "relatable",
+      "C": "relating",
+      "D": "relate"
+    },
+    "answer": "D",
+    "explanation_th": "หลัง modal verb can ต้องตามด้วย verb ช่องที่ 1 จึงใช้ relate",
+    "id": 200
+  },
+  {
+    "question": "Fairlawn Medical Clinic offers a full ________ of services as part of its community wellness programs.",
+    "choices": {
+      "A": "center",
+      "B": "surplus",
+      "C": "range",
+      "D": "type"
+    },
+    "answer": "C",
+    "explanation_th": "สำนวน full range of services ใช้ถูกต้องตามหลักภาษาและความหมาย",
+    "id": 201
+  },
+  {
+    "question": "The rear entrance to RC Bank will be closed for repairs and not ________ next Monday.",
+    "choices": {
+      "A": "accessible",
+      "B": "accessing",
+      "C": "access",
+      "D": "accesses"
+    },
+    "answer": "A",
+    "explanation_th": "โครงสร้าง will be + adjective จึงต้องใช้ accessible ซึ่งเป็น adjective",
+    "id": 202
+  },
+  {
+    "question": "Mr. Carson wants to see Carson audio products ________, even in remote regions of the world.",
+    "choices": {
+      "A": "decidedly",
+      "B": "furthermore",
+      "C": "rather",
+      "D": "everywhere"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยายการกระทำ และ everywhere ให้ความหมายสอดคล้องกับบริบทมากที่สุด",
+    "id": 203
+  },
+  {
+    "question": "We can buy office ________ such as desks and printers from any of our company's approved vendors.",
+    "choices": {
+      "A": "equip",
+      "B": "equipping",
+      "C": "equipment",
+      "D": "equipped"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำนามที่ถูกขยายด้วย office และตามด้วย such as จึงใช้ equipment ซึ่งเป็นคำนามแปลว่า อุปกรณ์",
+    "id": 204
+  },
+  {
+    "question": "When taking a book order, agents must record the customer's name and the ________ price of each item.",
+    "choices": {
+      "A": "assembled",
+      "B": "listed",
+      "C": "addressed",
+      "D": "earned"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้เป็น adjective ขยายคำนาม price และ listed แปลว่า ที่ระบุไว้ เหมาะกับบริบทมากที่สุด",
+    "id": 205
+  },
+  {
+    "question": "The building will be furnished ________ the supervisors do their inspection.",
+    "choices": {
+      "A": "with",
+      "B": "these",
+      "C": "once",
+      "D": "just"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น conjunction เพื่อเชื่อมสองประโยค once แปลว่า เมื่อ",
+    "id": 206
+  },
+  {
+    "question": "In a strong display of confidence, the firm's board of directors ________ approved the merger.",
+    "choices": {
+      "A": "superficially",
+      "B": "regularly",
+      "C": "magnificently",
+      "D": "unanimously"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้เป็น adverb ขยาย verb approved และ unanimously แปลว่า เป็นเอกฉันท์",
+    "id": 207
+  },
+  {
+    "question": "When recently ________, residents of Mill Creek Park said that street disrepair is the issue that concerns them most.",
+    "choices": {
+      "A": "poll",
+      "B": "polls",
+      "C": "pollster",
+      "D": "polled"
+    },
+    "answer": "D",
+    "explanation_th": "หลัง adverb recently ต้องตามด้วย verb ที่ถูกใช้ในรูป past participle จึงใช้ polled",
+    "id": 208
+  },
+  {
+    "question": "Ms. Rivera agreed to work on the holiday ________ Mr. Grant could attend the conference.",
+    "choices": {
+      "A": "considering",
+      "B": "so that",
+      "C": "as if",
+      "D": "wherever"
+    },
+    "answer": "B",
+    "explanation_th": "so that เป็น conjunction ใช้แสดงจุดประสงค์ แปลว่า เพื่อ",
+    "id": 209
+  },
+  {
+    "question": "The clerk collects packages from each department twice a day and takes them to the mailroom ________.",
+    "choices": {
+      "A": "throughout",
+      "B": "all along",
+      "C": "too much",
+      "D": "downstairs"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้เป็น adverb บอกสถานที่ และ downstairs แปลว่า ชั้นล่าง",
+    "id": 210
+  },
+  {
+    "question": "Please inform Ms. Erwin of any complaints ________ those already discussed in today's meeting.",
+    "choices": {
+      "A": "beyond",
+      "B": "between",
+      "C": "during",
+      "D": "against"
+    },
+    "answer": "A",
+    "explanation_th": "beyond เป็น preposition แปลว่า นอกเหนือจาก เหมาะกับโครงสร้าง beyond + noun phrase",
+    "id": 211
+  },
+  {
+    "question": "The Tonsin Writers League is a reputable organization with highly ________ members.",
+    "choices": {
+      "A": "accomplishes",
+      "B": "accomplishment",
+      "C": "accomplished",
+      "D": "accomplish"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งนี้เป็น adjective ที่ถูกขยายด้วย highly และใช้ขยายคำนาม members",
+    "id": 212
+  },
+  {
+    "question": "As Mr. Nakata's assistant, Ms. Bain is in charge of ________ him on the latest financial news.",
+    "choices": {
+      "A": "discussing",
+      "B": "briefing",
+      "C": "resuming",
+      "D": "narrating"
+    },
+    "answer": "B",
+    "explanation_th": "หลัง preposition of ต้องตามด้วย gerund และ briefing มีความหมายเหมาะสมกับบริบท",
+    "id": 213
+  },
+  {
+    "question": "The event planner determined that Tuesday's forum will require ________ chairs.",
+    "choices": {
+      "A": "addition",
+      "B": "additions",
+      "C": "additional",
+      "D": "additionally"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adjective ขยายคำนาม chairs จึงใช้ additional",
+    "id": 214
+  },
+  {
+    "question": "Ms. Hu will check the storage closet before she ________ more office supplies.",
+    "choices": {
+      "A": "contains",
+      "B": "orders",
+      "C": "writes",
+      "D": "copies"
+    },
+    "answer": "B",
+    "explanation_th": "ประโยคย่อยต้องมี main verb และ orders มีความหมายเหมาะสมกับบริบทมากที่สุด",
+    "id": 215
+  },
+  {
+    "question": "All sales staff are asked to acknowledge their ________ in Monday's workshop.",
+    "choices": {
+      "A": "participate",
+      "B": "participates",
+      "C": "participated",
+      "D": "participation"
+    },
+    "answer": "D",
+    "explanation_th": "หลัง possessive adjective their ต้องตามด้วยคำนาม จึงใช้ participation",
+    "id": 216
+  },
+  {
+    "question": "The commercial for Zhou's Cafe was ________ Sunn Agency's best advertisement of the year.",
+    "choices": {
+      "A": "easy",
+      "B": "ease",
+      "C": "easiest",
+      "D": "easily"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb เพื่อขยายคำว่า best จึงใช้ easily",
+    "id": 217
+  },
+  {
+    "question": "Use coupon code SAVE20 to purchase ________ perfume or cologne for 20 percent off.",
+    "choices": {
+      "A": "any",
+      "B": "few",
+      "C": "single",
+      "D": "many"
+    },
+    "answer": "A",
+    "explanation_th": "any ใช้ขยายคำนามเอกพจน์หรือพหูพจน์ในบริบทการเสนอโปรโมชันได้เหมาะสม",
+    "id": 218
+  },
+  {
+    "question": "Talk-Talk Cell Phone Company will soon be merging with its main ________.",
+    "choices": {
+      "A": "competitor",
+      "B": "competing",
+      "C": "competitive",
+      "D": "competitively"
+    },
+    "answer": "A",
+    "explanation_th": "หลัง its main ต้องเป็นคำนาม และ competitor มีความหมายเหมาะสม",
+    "id": 219
+  },
+  {
+    "question": "Ms. Ellis designed one of the most ________ marketing campaigns the department had seen.",
+    "choices": {
+      "A": "create",
+      "B": "creation",
+      "C": "creative",
+      "D": "creatively"
+    },
+    "answer": "C",
+    "explanation_th": "โครงสร้าง the most + adjective จึงใช้ creative",
+    "id": 220
+  },
+  {
+    "question": "Last month we received numerous ________ comments from customers on our blog.",
+    "choices": {
+      "A": "eventual",
+      "B": "probable",
+      "C": "close",
+      "D": "positive"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้เป็น adjective ขยาย comments และ positive เหมาะกับบริบทมากที่สุด",
+    "id": 221
+  },
+  {
+    "question": "Beginning on August 1, patients will be asked to complete a short survey ________ each visit.",
+    "choices": {
+      "A": "inside",
+      "B": "after",
+      "C": "where",
+      "D": "whenever"
+    },
+    "answer": "B",
+    "explanation_th": "after เป็น preposition ใช้เชื่อมกับคำนาม each visit ได้ถูกต้อง",
+    "id": 222
+  },
+  {
+    "question": "Viewing the beautiful landscape outside her door ________ inspires Elia Colao to paint.",
+    "choices": {
+      "A": "continually",
+      "B": "continue",
+      "C": "continual",
+      "D": "continued"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb เพื่อขยาย verb inspires จึงใช้ continually",
+    "id": 223
+  },
+  {
+    "question": "Although the parts are made in China, the __________ of Jamy bicycles is done in Canada.",
+    "choices": {
+      "A": "vision",
+      "B": "meeting",
+      "C": "approach",
+      "D": "assembly"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งหลัง article 'the' และหน้า of-phrase ต้องเป็นคำนาม และความหมายที่เหมาะสมคือ 'การประกอบ'",
+    "id": 224
+  },
+  {
+    "question": "Many businesses promote carpooling __________ traffic congestion.",
+    "choices": {
+      "A": "is prevented",
+      "B": "prevent",
+      "C": "to prevent",
+      "D": "prevented"
+    },
+    "answer": "C",
+    "explanation_th": "หลัง verb 'promote' ใช้ infinitive with to เพื่อบอกวัตถุประสงค์",
+    "id": 225
+  },
+  {
+    "question": "__________ the repairs are complete, only essential personnel are allowed in the building.",
+    "choices": {
+      "A": "Despite",
+      "B": "Finally",
+      "C": "Until",
+      "D": "During"
+    },
+    "answer": "C",
+    "explanation_th": "ต้องใช้ subordinating conjunction เชื่อมประโยคหลักกับประโยคย่อย แสดงความหมาย 'จนกว่า'",
+    "id": 226
+  },
+  {
+    "question": "We apologize for having used the wrong colors on the Slarott Architecture brochures and will deliver __________ on Friday.",
+    "choices": {
+      "A": "replacing",
+      "B": "replaces",
+      "C": "replaced",
+      "D": "replacements"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งกรรมของ verb 'deliver' ต้องเป็นคำนาม และใช้รูปพหูพจน์ได้เหมาะสม",
+    "id": 227
+  },
+  {
+    "question": "Employees must store all tools __________ at the end of the shift.",
+    "choices": {
+      "A": "properly",
+      "B": "restfully",
+      "C": "truly",
+      "D": "finely"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb เพื่อขยาย verb 'store' และความหมายเหมาะสมที่สุดคือ 'อย่างถูกต้อง'",
+    "id": 228
+  },
+  {
+    "question": "An __________ to renovate the old factory was submitted to the city council.",
+    "choices": {
+      "A": "application",
+      "B": "establishment",
+      "C": "experience",
+      "D": "accomplishment"
+    },
+    "answer": "A",
+    "explanation_th": "หลัง article 'an' ต้องเป็นคำนาม และ infinitive phrase ทำหน้าที่ขยายคำนามนั้น",
+    "id": 229
+  },
+  {
+    "question": "Customers __________ wish to return a defective item may do so within twenty days of the date of purchase.",
+    "choices": {
+      "A": "whose",
+      "B": "who",
+      "C": "which",
+      "D": "whichever"
+    },
+    "answer": "B",
+    "explanation_th": "เป็น relative clause ขยายคำนามที่เป็นคน (customers) จึงใช้ 'who'",
+    "id": 230
+  },
+  {
+    "question": "The Golubovich House will be open __________ a special living-history program on Sunday.",
+    "choices": {
+      "A": "from",
+      "B": "around",
+      "C": "for",
+      "D": "by"
+    },
+    "answer": "C",
+    "explanation_th": "ใช้ preposition 'for' เพื่อแสดงวัตถุประสงค์หรือกิจกรรมที่เปิดให้",
+    "id": 231
+  },
+  {
+    "question": "Mr. Wijaya is reviewing the resumes to select the candidate best __________ for the position.",
+    "choices": {
+      "A": "qualify",
+      "B": "qualifications",
+      "C": "qualifying",
+      "D": "qualified"
+    },
+    "answer": "D",
+    "explanation_th": "โครงสร้าง 'the best + adj' ใช้ past participle 'qualified' เพื่อขยายคำนาม",
+    "id": 232
+  },
+  {
+    "question": "Tourists praise Navala City's world-class beaches __________ its historical attractions.",
+    "choices": {
+      "A": "as well as",
+      "B": "yet",
+      "C": "so that",
+      "D": "when"
+    },
+    "answer": "A",
+    "explanation_th": "ใช้ coordinating conjunction เพื่อเชื่อมวลีที่มีสถานะเท่ากัน แปลว่า 'รวมถึง'",
+    "id": 233
+  },
+  {
+    "question": "Mr. Chandling will cover any time-sensitive work __________ Mr. Tan is on vacation.",
+    "choices": {
+      "A": "along",
+      "B": "besides",
+      "C": "while",
+      "D": "then"
+    },
+    "answer": "C",
+    "explanation_th": "ประโยคนี้ต้องใช้ conjunction เพื่อเชื่อมสองประโยค และ while แปลว่า ขณะที่ ใช้ได้ถูกต้องตามโครงสร้าง",
+    "id": 234
+  },
+  {
+    "question": "Laura Gless promotes faculty-led study programs in __________ such as France and Italy.",
+    "choices": {
+      "A": "destinations",
+      "B": "ambitions",
+      "C": "purposes",
+      "D": "intentions"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำนาม และ destinations มีความหมายสอดคล้องกับ France และ Italy",
+    "id": 235
+  },
+  {
+    "question": "Mr. Stafford e-mailed the clients to ask __________ there is a train station near their office.",
+    "choices": {
+      "A": "so",
+      "B": "about",
+      "C": "whether",
+      "D": "of"
+    },
+    "answer": "C",
+    "explanation_th": "ใช้ whether เพื่อเชื่อม noun clause หลังคำว่า ask ได้ถูกต้อง",
+    "id": 236
+  },
+  {
+    "question": "Last year, the city __________ nearly 500 building permits to small-business owners.",
+    "choices": {
+      "A": "regarded",
+      "B": "issued",
+      "C": "performed",
+      "D": "constructed"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น verb และ issued ใช้กับ building permits ได้ถูกต้องตามสำนวน",
+    "id": 237
+  },
+  {
+    "question": "Local merchants are hopeful that if this new business succeeds, __________ will also benefit.",
+    "choices": {
+      "A": "theirs",
+      "B": "them",
+      "C": "their",
+      "D": "themselves"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น possessive pronoun ทำหน้าที่เป็นประธานของประโยคย่อย จึงใช้ theirs",
+    "id": 238
+  },
+  {
+    "question": "Following the retirement of Mr. Whalen, the company __________ a search for a new CEO.",
+    "choices": {
+      "A": "connected",
+      "B": "launched",
+      "C": "persuaded",
+      "D": "treated"
+    },
+    "answer": "B",
+    "explanation_th": "สำนวน launched a search แปลว่า เริ่มดำเนินการค้นหา ใช้ถูกต้องตามบริบท",
+    "id": 239
+  },
+  {
+    "question": "Ms. Travaglini filed the paperwork with the facilities department __________ a week ago.",
+    "choices": {
+      "A": "beyond",
+      "B": "over",
+      "C": "past",
+      "D": "through"
+    },
+    "answer": "B",
+    "explanation_th": "ใช้ over ในความหมายของช่วงเวลา เช่น over a week ago",
+    "id": 240
+  },
+  {
+    "question": "After the lease __________, customers have the option of purchasing the car or returning it to their local dealer.",
+    "choices": {
+      "A": "expired",
+      "B": "is expiring",
+      "C": "will be expiring",
+      "D": "expires"
+    },
+    "answer": "D",
+    "explanation_th": "ประโยคย่อยต้องมี main verb และใช้ present simple เพื่อกล่าวถึงเงื่อนไขทั่วไป",
+    "id": 241
+  },
+  {
+    "question": "The Jones News Hour is broadcast __________ on radio and television.",
+    "choices": {
+      "A": "instinctively",
+      "B": "simultaneously",
+      "C": "collectively",
+      "D": "mutually"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยาย verb broadcast และ simultaneously แปลว่า พร้อมกัน",
+    "id": 242
+  },
+  {
+    "question": "Ms. Choi would have been at the keynote address if her train __________ on time.",
+    "choices": {
+      "A": "arrives",
+      "B": "will arrive",
+      "C": "had arrived",
+      "D": "arriving"
+    },
+    "answer": "C",
+    "explanation_th": "เป็น conditional type 3 โครงสร้าง if + had + V3, would have + V3",
+    "id": 243
+  },
+  {
+    "question": "__________ account will be credited after we receive the returned merchandise.",
+    "choices": {
+      "A": "You",
+      "B": "Yours",
+      "C": "Your",
+      "D": "Yourself"
+    },
+    "answer": "C",
+    "explanation_th": "ตำแหน่งหน้าคำนาม account ต้องใช้ possessive adjective จึงใช้ Your",
+    "id": 244
+  },
+  {
+    "question": "Late entries for the cake decoration contest will not be __________.",
+    "choices": {
+      "A": "solved",
+      "B": "accepted",
+      "C": "decided",
+      "D": "earned"
+    },
+    "answer": "B",
+    "explanation_th": "โครงสร้าง will not be + past participle และ accepted มีความหมายเหมาะสมกับบริบทมากที่สุด",
+    "id": 245
+  },
+  {
+    "question": "The newspaper has seen an __________ in the number of subscribers who read the online version.",
+    "choices": {
+      "A": "increase",
+      "B": "increases",
+      "C": "increasingly",
+      "D": "increased"
+    },
+    "answer": "A",
+    "explanation_th": "หลัง article an ต้องเป็นคำนามเอกพจน์ จึงใช้ increase",
+    "id": 246
+  },
+  {
+    "question": "Every attorney at the firm of Duncan and Hulce has practiced law __________ more than ten years.",
+    "choices": {
+      "A": "at",
+      "B": "for",
+      "C": "on",
+      "D": "by"
+    },
+    "answer": "B",
+    "explanation_th": "present perfect tense ใช้ for เพื่อบอกระยะเวลา",
+    "id": 247
+  },
+  {
+    "question": "Prethart Tool Company has created a more __________ drill than its previous models.",
+    "choices": {
+      "A": "powerful",
+      "B": "powers",
+      "C": "powerfully",
+      "D": "power"
+    },
+    "answer": "A",
+    "explanation_th": "โครงสร้าง more + adjective และ powerful เป็น adjective ที่เหมาะสม",
+    "id": 248
+  },
+  {
+    "question": "To find out if an item on this Web site is in stock, __________ highlight the item and click the \"Check on it\" button.",
+    "choices": {
+      "A": "mostly",
+      "B": "simply",
+      "C": "enough",
+      "D": "quite"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยาย verb highlight และ simply ใช้ได้เหมาะสม",
+    "id": 249
+  },
+  {
+    "question": "Mr. Jones __________ Ms. Cheng's clients while she is on a business trip to Hong Kong.",
+    "choices": {
+      "A": "will assist",
+      "B": "assisted",
+      "C": "to assist",
+      "D": "is assisted"
+    },
+    "answer": "A",
+    "explanation_th": "ประโยคหลักต้องมี main verb และ tense ต้องสอดคล้องกับ while-clause ที่เป็น present",
+    "id": 250
+  },
+  {
+    "question": "The Jossty Company offers insurance policies to renters at the lowest rates __________.",
+    "choices": {
+      "A": "ready",
+      "B": "strong",
+      "C": "available",
+      "D": "agreeable"
+    },
+    "answer": "C",
+    "explanation_th": "available เป็น postpositive adjective ใช้วางหลังคำนาม rates ได้ถูกต้อง",
+    "id": 251
+  },
+  {
+    "question": "__________ the Editorial Department receives the author's final approval, the manuscript should be sent to the printer.",
+    "choices": {
+      "A": "As soon as",
+      "B": "Still",
+      "C": "In the meantime",
+      "D": "For example"
+    },
+    "answer": "A",
+    "explanation_th": "ต้องใช้ subordinating conjunction เพื่อเชื่อมประโยคย่อยกับประโยคหลัก",
+    "id": 252
+  },
+  {
+    "question": "Sidewalks in the town of Newburgh are __________ one meter wide.",
+    "choices": {
+      "A": "general",
+      "B": "generally",
+      "C": "generalize",
+      "D": "generalization"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb เพื่อขยาย adjective one meter wide",
+    "id": 253
+  },
+  {
+    "question": "The housing authority has formed a __________ to look for new construction locations.",
+    "choices": {
+      "A": "member",
+      "B": "building",
+      "C": "frontier",
+      "D": "committee"
+    },
+    "answer": "D",
+    "explanation_th": "หลัง article a ต้องเป็นคำนาม และความหมายที่เหมาะสมกับการตั้งกลุ่มเพื่อค้นหาสถานที่ก่อสร้างใหม่คือ committee",
+    "id": 254
+  },
+  {
+    "question": "A recent study has found that those __________ regularly read food labels tend to be healthier.",
+    "choices": {
+      "A": "what",
+      "B": "where",
+      "C": "who",
+      "D": "when"
+    },
+    "answer": "C",
+    "explanation_th": "เป็น relative clause ขยายคำนาม those ซึ่งหมายถึงคน จึงต้องใช้ relative pronoun คือ who",
+    "id": 255
+  },
+  {
+    "question": "If you are not __________ with your Electoshine toothbrush, you may return it for a full refund.",
+    "choices": {
+      "A": "satisfaction",
+      "B": "satisfying",
+      "C": "satisfied",
+      "D": "satisfy"
+    },
+    "answer": "C",
+    "explanation_th": "หลัง verb to be (are) ต้องตามด้วย adjective เพื่อบอกสภาพ จึงใช้ satisfied",
+    "id": 256
+  },
+  {
+    "question": "DG Feed Supply has shown strong growth heading __________ the end of the fiscal year.",
+    "choices": {
+      "A": "among",
+      "B": "into",
+      "C": "around",
+      "D": "between"
+    },
+    "answer": "B",
+    "explanation_th": "heading into เป็นสำนวนที่ใช้บอกการมุ่งเข้าสู่ช่วงเวลา จึงใช้ into ได้ถูกต้อง",
+    "id": 257
+  },
+  {
+    "question": "Book fair volunteers may be asked to work longer shifts if the need __________.",
+    "choices": {
+      "A": "arise",
+      "B": "arises",
+      "C": "had arisen",
+      "D": "arising"
+    },
+    "answer": "B",
+    "explanation_th": "ประธานคือ the need (เอกพจน์) และเป็น if clause แบบ present simple จึงใช้ arises",
+    "id": 258
+  },
+  {
+    "question": "On Tuesday, Mr. Molina will visit the Seoul office for the first time __________ becoming vice-president of operations.",
+    "choices": {
+      "A": "under",
+      "B": "past",
+      "C": "until",
+      "D": "since"
+    },
+    "answer": "D",
+    "explanation_th": "since ใช้เชื่อมประโยคกับวลี (gerund phrase) เพื่อบอกจุดเริ่มต้นของเหตุการณ์",
+    "id": 259
+  },
+  {
+    "question": "Attendees said the fireworks were the most __________ part of the festival.",
+    "choices": {
+      "A": "impression",
+      "B": "impressive",
+      "C": "impresses",
+      "D": "impressed"
+    },
+    "answer": "B",
+    "explanation_th": "โครงสร้าง the most + adjective และ impressive เป็น adjective ที่เหมาะสม",
+    "id": 260
+  },
+  {
+    "question": "The interview panel felt that Dinah Ong's education fit the job description of junior accountant __________.",
+    "choices": {
+      "A": "perfectly",
+      "B": "recently",
+      "C": "routinely",
+      "D": "occasionally"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb เพื่อขยาย verb fit และ perfectly ให้ความหมายเหมาะสมที่สุด",
+    "id": 261
+  },
+  {
+    "question": "The new software makes it possible to track purchases __________ at multiple points-of-sale.",
+    "choices": {
+      "A": "rely",
+      "B": "reliable",
+      "C": "reliant",
+      "D": "reliably"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยาย verb track จึงใช้ reliably",
+    "id": 262
+  },
+  {
+    "question": "__________ the next few months, Camion Vehicles will add more features to its sedans.",
+    "choices": {
+      "A": "Provided",
+      "B": "Applying",
+      "C": "Toward",
+      "D": "Over"
+    },
+    "answer": "D",
+    "explanation_th": "สำนวน Over the next few months ใช้บอกช่วงเวลาในอนาคตได้ถูกต้อง",
+    "id": 263
+  },
+  {
+    "id": 264,
+    "question": "Altona Printing is expecting a __________ upturn in holiday card orders in the next few weeks.",
+    "choices": {
+      "A": "considerable",
+      "B": "wide",
+      "C": "central",
+      "D": "dominant"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้เป็น adjective ขยายคำนาม upturn และ considerable ให้ความหมายว่า เพิ่มขึ้นอย่างมาก เหมาะสมที่สุด"
+  },
+  {
+    "id": 265,
+    "question": "By creating innovative packaging __________, EK2 Beverages hopes consumers will reuse their water bottles.",
+    "choices": {
+      "A": "designed",
+      "B": "designs",
+      "C": "designing",
+      "D": "designers"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำนามที่ถูกขยายด้วย innovative packaging จึงใช้ designs"
+  },
+  {
+    "id": 266,
+    "question": "Throughout her tenure at LPID Systems, Ms. Patterson has __________ at defining complex concepts in simple terms.",
+    "choices": {
+      "A": "excelled",
+      "B": "organized",
+      "C": "instructed",
+      "D": "simplified"
+    },
+    "answer": "A",
+    "explanation_th": "โครงสร้าง present perfect (has + V3) และสำนวน excelled at ใช้ถูกต้อง"
+  },
+  {
+    "id": 267,
+    "question": "Winslet Food Service has __________ to expand the cafeteria's menu offerings.",
+    "choices": {
+      "A": "promptly",
+      "B": "before",
+      "C": "although",
+      "D": "promised"
+    },
+    "answer": "D",
+    "explanation_th": "หลัง has ต้องเป็น verb ช่องที่ 3 และ promised เป็น main verb ที่ถูกต้อง"
+  },
+  {
+    "id": 268,
+    "question": "__________ the results of the customer survey, we may consider extending the store's evening hours until 9 P.M.",
+    "choices": {
+      "A": "Because",
+      "B": "Depending on",
+      "C": "Whereas",
+      "D": "In order for"
+    },
+    "answer": "B",
+    "explanation_th": "depending on เป็น preposition phrase ใช้เชื่อมกับ noun phrase ได้ถูกต้อง"
+  },
+  {
+    "id": 269,
+    "question": "Yerrow Cameras' lenses have a long telephoto reach yet an __________ lightweight casing.",
+    "choices": {
+      "A": "exceptions",
+      "B": "exception",
+      "C": "excepting",
+      "D": "exceptionally"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยาย adjective lightweight จึงใช้ exceptionally"
+  },
+  {
+    "id": 270,
+    "question": "After postponing her studies for many years, Ms. Ruiz __________ earned a degree in law.",
+    "choices": {
+      "A": "thoroughly",
+      "B": "distinctly",
+      "C": "eventually",
+      "D": "already"
+    },
+    "answer": "C",
+    "explanation_th": "eventually เป็น adverb แสดงผลลัพธ์ที่เกิดขึ้นในท้ายที่สุด เหมาะสมกับบริบท"
+  },
+  {
+    "id": 271,
+    "question": "A favorable report on the __________ of Seesom Eyewear convinced the partners to invest in the company.",
+    "choices": {
+      "A": "profitability",
+      "B": "profitable",
+      "C": "profited",
+      "D": "profitably"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็นคำนาม และ profitability มีความหมายตรงบริบทมากที่สุด"
+  },
+  {
+    "id": 272,
+    "question": "In Monday's meeting, Mr. Ito __________ the need to hire enough workers for the peak season.",
+    "choices": {
+      "A": "hesitated",
+      "B": "emphasized",
+      "C": "dominated",
+      "D": "launched"
+    },
+    "answer": "B",
+    "explanation_th": "emphasized เป็น verb ที่ใช้กับ the need ได้ถูกต้องตามความหมาย"
+  },
+  {
+    "id": 273,
+    "question": "Pugh Tower won the Best New Building Award for its creative __________ of sustainable materials.",
+    "choices": {
+      "A": "routine",
+      "B": "accessory",
+      "C": "incorporation",
+      "D": "submission"
+    },
+    "answer": "C",
+    "explanation_th": "หลัง adjective creative ต้องเป็นคำนาม และ incorporation แปลว่า การผสมผสาน เหมาะสมที่สุด"
+  },
+  {
+    "id": 274,
+    "question": "The custodial staff ________ that we clean our dishes before leaving the kitchen.",
+    "choices": {
+      "A": "requests",
+      "B": "behaves",
+      "C": "uses",
+      "D": "visits"
+    },
+    "answer": "A",
+    "explanation_th": "ประโยคหลักยังไม่มี main verb และตามด้วย noun clause (that + S + V) จึงต้องใช้ verb ที่แปลว่า ขอร้อง → requests"
+  },
+  {
+    "id": 275,
+    "question": "If customers lose their original warranty ________, they can download a new one from the Web site.",
+    "choices": {
+      "A": "certify",
+      "B": "certificate",
+      "C": "certifiable",
+      "D": "certifiably"
+    },
+    "answer": "B",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น noun เพื่อขยายคำว่า warranty จึงใช้ certificate"
+  },
+  {
+    "id": 276,
+    "question": "Our Portview branch is located ________ the central business district, between Burnside Avenue and Everett Street.",
+    "choices": {
+      "A": "on",
+      "B": "to",
+      "C": "for",
+      "D": "in"
+    },
+    "answer": "D",
+    "explanation_th": "ใช้ preposition in เพื่อบอกตำแหน่งที่ตั้งภายในพื้นที่ (the central business district)"
+  },
+  {
+    "id": 277,
+    "question": "None of the employees ________ that Mr. Annan planned to retire at the end of the year.",
+    "choices": {
+      "A": "knowingly",
+      "B": "known",
+      "C": "knew",
+      "D": "to know"
+    },
+    "answer": "C",
+    "explanation_th": "ประโยคหลักต้องใช้ verb ช่องที่ 2 ให้สอดคล้องกับโครงสร้าง past tense → knew"
+  },
+  {
+    "id": 278,
+    "question": "Apply to Joneston Stores today so as not to miss ________ chance to join a great sales team.",
+    "choices": {
+      "A": "you",
+      "B": "your",
+      "C": "yours",
+      "D": "yourself"
+    },
+    "answer": "B",
+    "explanation_th": "ต้องใช้ possessive adjective ขยายคำนาม chance จึงใช้ your"
+  },
+  {
+    "id": 279,
+    "question": "Employees are eligible to receive a ________ salary if they complete a special marketing course.",
+    "choices": {
+      "A": "possible",
+      "B": "frequent",
+      "C": "closed",
+      "D": "higher"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adjective ขยาย salary และ higher เหมาะสมกับความหมายมากที่สุด"
+  },
+  {
+    "id": 280,
+    "question": "Keeping the Deal, Jan Butler's latest volume on management style, is her most commercially ________ book to date.",
+    "choices": {
+      "A": "successfully",
+      "B": "successful",
+      "C": "succeed",
+      "D": "success"
+    },
+    "answer": "B",
+    "explanation_th": "commercially เป็น adverb ดังนั้นคำที่ตามหลังต้องเป็น adjective → successful"
+  },
+  {
+    "id": 281,
+    "question": "Present this postcard to a sales ________ at any of our stores and receive a £5.00 gift card.",
+    "choices": {
+      "A": "accessory",
+      "B": "associate",
+      "C": "faculty",
+      "D": "formula"
+    },
+    "answer": "B",
+    "explanation_th": "sales associate เป็นสำนวนหมายถึงพนักงานขาย ตัวเลือกอื่นไม่เหมาะกับบริบท"
+  },
+  {
+    "id": 282,
+    "question": "Lakeside Shopping Center has undergone ________ renovations in the last decade.",
+    "choices": {
+      "A": "multiple",
+      "B": "multiply",
+      "C": "multiples",
+      "D": "multiplied"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adjective ขยาย renovations จึงใช้ multiple"
+  },
+  {
+    "id": 283,
+    "question": "There is a mandatory meeting today for everyone involved in managing or recruiting ________.",
+    "choices": {
+      "A": "staplers",
+      "B": "volunteers",
+      "C": "devices",
+      "D": "headquarters"
+    },
+    "answer": "B",
+    "explanation_th": "recruiting ต้องตามด้วย noun ที่เป็นบุคคล จึงใช้ volunteers"
+  },
+  {
+    "id": 284,
+    "question": "The Smeeville bus system will accept only Rove Fare cards __________ May 1 onward.",
+    "choices": {
+      "A": "now",
+      "B": "from",
+      "C": "while",
+      "D": "when"
+    },
+    "answer": "B",
+    "explanation_th": "ใช้ from แสดงจุดเริ่มต้นของเวลา"
+  },
+  {
+    "id": 285,
+    "question": "Relocating for work is __________ a difficult decision, but it can be rewarding.",
+    "choices": {
+      "A": "understandably",
+      "B": "understanding",
+      "C": "understood",
+      "D": "understand"
+    },
+    "answer": "A",
+    "explanation_th": "ต้องใช้ adverb ขยาย adjective difficult"
+  },
+  {
+    "id": 286,
+    "question": "Last week Parmax Corporation __________ a disagreement with its main competitor concerning patent infringement.",
+    "choices": {
+      "A": "settling",
+      "B": "settler",
+      "C": "settle",
+      "D": "settled"
+    },
+    "answer": "D",
+    "explanation_th": "ใช้ past simple ให้สอดคล้องกับ last week"
+  },
+  {
+    "id": 287,
+    "question": "Khoury Dairy's upgraded milk-bottling system has __________ increased productivity in the Tallahassee plant.",
+    "choices": {
+      "A": "consistency",
+      "B": "consistencies",
+      "C": "consistent",
+      "D": "consistently"
+    },
+    "answer": "D",
+    "explanation_th": "ต้องใช้ adverb ขยาย verb increased"
+  },
+  {
+    "id": 288,
+    "question": "The Rinka 2000 blender has not received a single __________ in the New Products Web forum.",
+    "choices": {
+      "A": "complained",
+      "B": "complaint",
+      "C": "complaining",
+      "D": "complain"
+    },
+    "answer": "B",
+    "explanation_th": "single ต้องตามด้วย noun เอกพจน์"
+  },
+  {
+    "id": 289,
+    "question": "After raising $45 million last year, Yamamoto Technologies is now __________ Seattle's best-funded companies.",
+    "choices": {
+      "A": "into",
+      "B": "over",
+      "C": "among",
+      "D": "across"
+    },
+    "answer": "C",
+    "explanation_th": "among ใช้เมื่ออยู่ในกลุ่มเดียวกัน"
+  },
+  {
+    "id": 290,
+    "question": "Deangelo's Delights was so popular that the owner opened two __________ bakeries.",
+    "choices": {
+      "A": "allowable",
+      "B": "additional",
+      "C": "uninterested",
+      "D": "inclusive"
+    },
+    "answer": "B",
+    "explanation_th": "additional แปลว่า เพิ่มเติม เหมาะกับบริบท"
+  },
+  {
+    "id": 291,
+    "question": "Chef Octavia Farina took over Fratelli's Restaurant __________ the previous chef left to open a new restaurant.",
+    "choices": {
+      "A": "unless",
+      "B": "rather than",
+      "C": "as if",
+      "D": "after"
+    },
+    "answer": "D",
+    "explanation_th": "after ใช้เชื่อมลำดับเหตุการณ์"
+  },
+  {
+    "id": 292,
+    "question": "The director of Wingstom Foods commended Ms. Weiss for increasing __________ in the bakery division.",
+    "choices": {
+      "A": "produced",
+      "B": "producing",
+      "C": "production",
+      "D": "productive"
+    },
+    "answer": "C",
+    "explanation_th": "ต้องใช้ noun เพื่อเป็นกรรมของ increasing"
+  },
+  {
+    "id": 293,
+    "question": "Greg Owens, founder of multinational Hermes Taxi Service, used to drive a taxi __________.",
+    "choices": {
+      "A": "he",
+      "B": "his",
+      "C": "himself",
+      "D": "his own"
+    },
+    "answer": "C",
+    "explanation_th": "ใช้ reflexive pronoun เมื่อประธานและกรรมเป็นคนเดียวกัน"
+  },
+  {
+    "id": 294,
+    "question": "Starlight Theaters is proud to announce record earnings for the third quarter, far exceeding __________.",
+    "choices": {
+      "A": "adjustments",
+      "B": "endorsements",
+      "C": "computations",
+      "D": "expectations"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งหลัง exceeding ต้องเป็น noun และ expectations มีความหมายเหมาะสมกับบริบทมากที่สุด"
+  },
+  {
+    "id": 295,
+    "question": "Employees can attend one of the many workshops offered, __________ seems most interesting.",
+    "choices": {
+      "A": "whichever",
+      "B": "however",
+      "C": "everyone",
+      "D": "much"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น relative pronoun เพื่อเชื่อม relative clause จึงใช้ whichever"
+  },
+  {
+    "id": 296,
+    "question": "__________ her strong negotiation skills, Marie Russel was made Sanwa, Inc.'s lead sales contact.",
+    "choices": {
+      "A": "Given",
+      "B": "Deciding",
+      "C": "Finding",
+      "D": "Because"
+    },
+    "answer": "A",
+    "explanation_th": "given เป็น preposition แปลว่า เมื่อพิจารณาถึง ใช้เชื่อม phrase ได้ถูกต้อง"
+  },
+  {
+    "id": 297,
+    "question": "A locked suggestion box will allow employees to submit feedback to management __________.",
+    "choices": {
+      "A": "anonymously",
+      "B": "approximately",
+      "C": "expressly",
+      "D": "patiently"
+    },
+    "answer": "A",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยาย verb submit และ anonymously เหมาะสมที่สุด"
+  },
+  {
+    "id": 298,
+    "question": "A new strategy is under development to __________ our products more aggressively overseas.",
+    "choices": {
+      "A": "invest",
+      "B": "compete",
+      "C": "participate",
+      "D": "market"
+    },
+    "answer": "D",
+    "explanation_th": "หลัง to ต้องเป็น verb ช่องที่ 1 และ market มีความหมายตรงบริบท"
+  },
+  {
+    "id": 299,
+    "question": "__________ on the city's ongoing revitalization project, Mayor Owen promised that residents would be pleased with the results.",
+    "choices": {
+      "A": "Comment",
+      "B": "Comments",
+      "C": "Commented",
+      "D": "Commenting"
+    },
+    "answer": "D",
+    "explanation_th": "เป็น reduced relative clause จึงใช้ verb-ing คือ Commenting"
+  },
+  {
+    "id": 300,
+    "question": "__________, repairs to the plumbing pipes in the Moffett Building will be costly.",
+    "choices": {
+      "A": "Tremendously",
+      "B": "Unfortunately",
+      "C": "Casually",
+      "D": "Enormously"
+    },
+    "answer": "B",
+    "explanation_th": "adverb ที่ใช้ขยายทั้งประโยค และสื่อความหมายเหมาะสมคือ Unfortunately"
+  },
+  {
+    "id": 301,
+    "question": "The CEO's speech will be recorded in its __________ and made available to employees who could not attend the meeting.",
+    "choices": {
+      "A": "entirety",
+      "B": "system",
+      "C": "perception",
+      "D": "estimation"
+    },
+    "answer": "A",
+    "explanation_th": "หลัง possessive adjective its ต้องเป็น noun และ entirety หมายถึง ทั้งหมด"
+  },
+  {
+    "id": 302,
+    "question": "Trails on the southeast side of the mountain are often closed __________ because storms tend to occur without warning.",
+    "choices": {
+      "A": "accidentally",
+      "B": "coincidentally",
+      "C": "steeply",
+      "D": "unexpectedly"
+    },
+    "answer": "D",
+    "explanation_th": "ตำแหน่งนี้ต้องเป็น adverb ขยาย closed และ unexpectedly สอดคล้องกับ without warning"
+  },
+  {
+    "id": 303,
+    "question": "Please submit your hours __________ any work-related expense reports by Friday.",
+    "choices": {
+      "A": "as well as",
+      "B": "above all",
+      "C": "in addition",
+      "D": "in case that"
+    },
+    "answer": "A",
+    "explanation_th": "as well as ใช้เชื่อมคำนามสองส่วนที่มีสถานะเท่ากัน"
+  },
+  {
+    "id": 304,
+    "question": "The head office holds workshops that can prepare ------ to lead a team.",
+    "choices": {
+      "A": "you",
+      "B": "your",
+      "C": "yourself",
+      "D": "yourselves"
+    },
+    "answer": "A",
+    "explanation_th": "Object Pronoun: หลังกริยา prepare ต้องการกรรม (Object) 'you' จึงเป็นคำตอบที่ถูกต้อง"
+  },
+  {
+    "id": 305,
+    "question": "Ms. Kingston decided to reserve transportation to the meeting venue ------ the clients.",
+    "choices": {
+      "A": "but",
+      "B": "off",
+      "C": "for",
+      "D": "down"
+    },
+    "answer": "C",
+    "explanation_th": "Preposition: 'for' (สำหรับ) ใช้ระบุวัตถุประสงค์ว่าจองพาหนะไว้ให้ใคร"
+  },
+  {
+    "id": 306,
+    "question": "------ attempted to answer questions about local and national history.",
+    "choices": {
+      "A": "Contests",
+      "B": "Contestant",
+      "C": "Contesting",
+      "D": "Contestants"
+    },
+    "answer": "D",
+    "explanation_th": "Plural Noun: ประธานต้องเป็นคน และเนื่องจากไม่มี a/an นำหน้า จึงต้องเป็นพหูพจน์ 'Contestants'"
+  },
+  {
+    "id": 307,
+    "question": "The \"Business Plus\" lecture will outline things you should do ------ after launching a new product.",
+    "choices": {
+      "A": "immediately",
+      "B": "nearly",
+      "C": "previously",
+      "D": "popularly"
+    },
+    "answer": "A",
+    "explanation_th": "Adverb: 'immediately' (ทันที) ขยายกริยา do เพื่อบอกความรวดเร็วในการปฏิบัติงาน"
+  },
+  {
+    "id": 308,
+    "question": "In its ------ scene, the contemporary musical Picnic at the River depicts a joyful family celebration.",
+    "choices": {
+      "A": "final",
+      "B": "finally",
+      "C": "finality",
+      "D": "finalize"
+    },
+    "answer": "A",
+    "explanation_th": "Adjective: วางหน้าคำนาม scene เพื่อขยายว่าคือ 'ฉากสุดท้าย'"
+  },
+  {
+    "id": 309,
+    "question": "The newly hired assistant is ------ and very eager to learn all of the office's procedures.",
+    "choices": {
+      "A": "capable",
+      "B": "capably",
+      "C": "capability",
+      "D": "capabilities"
+    },
+    "answer": "A",
+    "explanation_th": "Adjective: หลัง Linking Verb (is) ต้องใช้ Adj เพื่อบอกลักษณะของประธาน (assistant)"
+  },
+  {
+    "id": 310,
+    "question": "Customers must write their initials on the dotted lines to indicate their ------ to the terms of the contract.",
+    "choices": {
+      "A": "consent",
+      "B": "receipt",
+      "C": "ability",
+      "D": "deal"
+    },
+    "answer": "A",
+    "explanation_th": "Vocabulary: 'consent' (ความยินยอม) ใช้ระบุว่าลูกค้ายอมรับเงื่อนไขในสัญญา"
+  },
+  {
+    "id": 311,
+    "question": "The much-anticipated next episode of Cat and Mouse will be ------ tonight at nine on ZLTV.",
+    "choices": {
+      "A": "transformed",
+      "B": "entertained",
+      "C": "overcome",
+      "D": "broadcast"
+    },
+    "answer": "D",
+    "explanation_th": "Passive Voice: 'be broadcast' แปลว่า ถูกออกอากาศ ใช้กับรายการทีวี"
+  },
+  {
+    "id": 312,
+    "question": "Noted chef Pierre Massasoit has ------ been awarded top prizes in famous cooking competitions.",
+    "choices": {
+      "A": "regular",
+      "B": "regularly",
+      "C": "regularity",
+      "D": "regularize"
+    },
+    "answer": "B",
+    "explanation_th": "Adverb: วางหน้า V.3 (awarded) เพื่อขยายกริยาว่าได้รับรางวัล 'เป็นประจำ'"
+  },
+  {
+    "id": 313,
+    "question": "The employees were able to choose among a list of industrial machinery ------ the headquarters.",
+    "choices": {
+      "A": "from",
+      "B": "after",
+      "C": "into",
+      "D": "up"
+    },
+    "answer": "A",
+    "explanation_th": "Preposition: 'from' ใช้ระบุแหล่งที่มาว่ารายการเครื่องจักรมาจากที่ใด"
+  },
+  {
+    "id": 314,
+    "question": "Because of the poor condition of its furniture, the small conference room is not considered ------ for formal meetings.",
+    "choices": {
+      "A": "appropriate",
+      "B": "timely",
+      "C": "competent",
+      "D": "responsible"
+    },
+    "answer": "A",
+    "explanation_th": "Adjective: 'appropriate' (เหมาะสม) ขยายประธานเพื่อบอกว่าห้องไม่เหมาะกับการประชุม"
+  },
+  {
+    "id": 315,
+    "question": "We were surprised to learn that one of the boxes showed ------ damage after being shipped from the warehouse.",
+    "choices": {
+      "A": "noticeable",
+      "B": "noticeably",
+      "C": "notices",
+      "D": "noticing"
+    },
+    "answer": "A",
+    "explanation_th": "Adjective: 'noticeable' (ที่สังเกตเห็นได้) วางหน้าคำนาม damage เพื่อบอกลักษณะความเสียหาย"
+  },
+  {
+    "id": 316,
+    "question": "Marlexia Shipping Co. will not ------ freight between trucks and trains any longer.",
+    "choices": {
+      "A": "transferred",
+      "B": "transfer",
+      "C": "transferring",
+      "D": "transfers"
+    },
+    "answer": "B",
+    "explanation_th": "Verb Infinitive: หลัง Modal Verb (will) ต้องใช้กริยาไม่ผัน 'transfer'"
+  },
+  {
+    "id": 317,
+    "question": "Onderik Garage carried out a ------ while the vehicle's owner was out of town.",
+    "choices": {
+      "A": "modification",
+      "B": "modify",
+      "C": "modified",
+      "D": "modifies"
+    },
+    "answer": "A",
+    "explanation_th": "Noun: หลัง Article 'a' ต้องการคำนาม 'modification' (การดัดแปลง) เป็นกรรม"
+  },
+  {
+    "id": 318,
+    "question": "The chief technician had ------ to operate the laboratory's most sensitive instruments at his discretion.",
+    "choices": {
+      "A": "design",
+      "B": "request",
+      "C": "permission",
+      "D": "benefit"
+    },
+    "answer": "C",
+    "explanation_th": "Vocabulary: 'permission' (การอนุญาต) เข้ากับบริบทการได้รับสิทธิ์ใช้งานเครื่องมือ"
+  },
+  {
+    "id": 319,
+    "question": "The vendor warned that the data conversion project would ------ fall behind schedule due to software issues.",
+    "choices": {
+      "A": "probably",
+      "B": "probable",
+      "C": "probabilities",
+      "D": "probability"
+    },
+    "answer": "A",
+    "explanation_th": "Adverb: 'probably' (น่าจะ) ขยายกริยา fall เพื่อบอกความน่าจะเป็น"
+  },
+  {
+    "id": 320,
+    "question": "After the manager's ------, the factory began to produce goods much more efficiently.",
+    "choices": {
+      "A": "intervention",
+      "B": "intervene",
+      "C": "intervened",
+      "D": "intervening"
+    },
+    "answer": "A",
+    "explanation_th": "Noun: หลัง Possessive ('s) ต้องการคำนาม 'intervention' (การเข้าแทรกแซง/จัดการ)"
+  },
+  {
+    "id": 321,
+    "question": "The accounting office is ------ located on the second floor of the main building.",
+    "choices": {
+      "A": "convenience",
+      "B": "convenient",
+      "C": "conveniently",
+      "D": "conveniences"
+    },
+    "answer": "C",
+    "explanation_th": "Adverb: 'conveniently' ขยาย Adjective (located) เพื่อบอกว่าตั้งอยู่ในจุดที่สะดวก"
+  },
+  {
+    "id": 322,
+    "question": "Ms. Gish requested that the technical report be ------ as soon as the results of the study are available.",
+    "choices": {
+      "A": "updated",
+      "B": "updates",
+      "C": "updating",
+      "D": "update"
+    },
+    "answer": "A",
+    "explanation_th": "Subjunctive/Passive: หลัง be ในโครงสร้าง request that... be + V.3 เพื่อสื่อว่ารายงาน 'ถูกอัปเดต'"
+  },
+  {
+    "id": 323,
+    "question": "All of the board members were in ------ regarding the proposal to relocate the corporate headquarters.",
+    "choices": {
+      "A": "agreeable",
+      "B": "agree",
+      "C": "agreed",
+      "D": "agreement"
+    },
+    "answer": "D",
+    "explanation_th": "Noun: 'in agreement' เป็นสำนวนแปลว่า มีความเห็นพ้องต้องกัน"
+  },
+  {
+    "id": 324,
+    "question": "Drivers are reminded to park only in ------ spaces to avoid being fined or having their cars towed.",
+    "choices": {
+      "A": "designated",
+      "B": "designate",
+      "C": "designating",
+      "D": "designation"
+    },
+    "answer": "A",
+    "explanation_th": "Participial Adjective: 'designated' (ที่ถูกกำหนดไว้) ขยายคำนาม spaces"
+  },
+  {
+    "id": 325,
+    "question": "The latest statistics ------ that the number of people who own more than one house is on the rise.",
+    "choices": {
+      "A": "indicate",
+      "B": "indicative",
+      "C": "indication",
+      "D": "indicates"
+    },
+    "answer": "A",
+    "explanation_th": "Verb: Statistics เป็นนามพหูพจน์ (สถิติหลายชุด) จึงใช้กริยาไม่เติม s 'indicate'"
+  },
+  {
+    "id": 326,
+    "question": "The software is so ------ that most users can learn how to use it in just a few minutes.",
+    "choices": {
+      "A": "intuition",
+      "B": "intuitively",
+      "C": "intuitive",
+      "D": "intuit"
+    },
+    "answer": "C",
+    "explanation_th": "Adjective: หลัง Linking Verb (is) ในโครงสร้าง so...that ต้องการ Adj 'intuitive' (ใช้งานง่าย/ตามสัญชาตญาณ)"
+  },
+  {
+    "id": 327,
+    "question": "The HR director's speech was ------ briefly by a loud noise coming from the hallway.",
+    "choices": {
+      "A": "interrupted",
+      "B": "postponed",
+      "C": "dismissed",
+      "D": "prevented"
+    },
+    "answer": "A",
+    "explanation_th": "Passive Voice/Vocabulary: 'interrupted' (ถูกขัดจังหวะ) โดยเสียงดัง"
+  },
+  {
+    "id": 328,
+    "question": "Mr. Lopez has lived in the area for years, so he is ------ with all of the local shortcuts.",
+    "choices": {
+      "A": "familiar",
+      "B": "familiarity",
+      "C": "familiarly",
+      "D": "familiarize"
+    },
+    "answer": "A",
+    "explanation_th": "Adjective: 'be familiar with' เป็นสำนวนแปลว่า คุ้นเคยกับ..."
+  },
+  {
+    "id": 329,
+    "question": "The research team is ------ to finishing the project before the deadline next month.",
+    "choices": {
+      "A": "committed",
+      "B": "committedly",
+      "C": "commitment",
+      "D": "commit"
+    },
+    "answer": "A",
+    "explanation_th": "Passive/Adjective: 'be committed to + V-ing' แปลว่า มุ่งมั่น/ทุ่มเทที่จะทำ..."
+  },
+  {
+    "id": 330,
+    "question": "------ the new marketing strategy, sales have increased by fifteen percent over the last quarter.",
+    "choices": {
+      "A": "Due to",
+      "B": "Although",
+      "C": "In spite of",
+      "D": "Because"
+    },
+    "answer": "A",
+    "explanation_th": "Preposition: 'Due to' (เนื่องจาก) ตามด้วยวลีนาม เพื่อบอกสาเหตุที่ยอดขายเพิ่ม"
+  },
+  {
+    "id": 331,
+    "question": "The company's annual report provides a ------ overview of its financial performance.",
+    "choices": {
+      "A": "comprehensive",
+      "B": "comprehensively",
+      "C": "comprehension",
+      "D": "comprehend"
+    },
+    "answer": "A",
+    "explanation_th": "Adjective: 'comprehensive' (ที่ครอบคลุม) วางหน้า overview เพื่อขยายเนื้อหารายงาน"
+  },
+  {
+    "id": 332,
+    "question": "The new security system is ------ to be much more effective than the old one.",
+    "choices": {
+      "A": "expected",
+      "B": "expecting",
+      "C": "expectation",
+      "D": "expects"
+    },
+    "answer": "A",
+    "explanation_th": "Passive Voice: 'is expected' แปลว่า ถูกคาดหวัง/คาดการณ์ว่า..."
+  },
+  {
+    "id": 333,
+    "question": "Please ------ that all electronic devices must be turned off during the flight.",
+    "choices": {
+      "A": "note",
+      "B": "notice",
+      "C": "notify",
+      "D": "notification"
+    },
+    "answer": "A",
+    "explanation_th": "Verb: 'Please note that...' เป็นสำนวนแปลว่า โปรดทราบว่า/โปรดสังเกตว่า..."
+  },
+  {
+    "id": 334,
+    "question": "Diners at the Appleton Buffet have commented favorably on ____ wide variety of seafood dishes.",
+    "choices": {
+      "A": "we",
+      "B": "us",
+      "C": "our",
+      "D": "ours"
+    },
+    "answer": "C",
+    "explanation_th": "Possessive Adjective: ตำแหน่งหน้ากลุ่มคำนาม (wide variety) ต้องใช้คำแสดงความเป็นเจ้าของเพื่อขยาย Noun"
+  },
+  {
+    "id": 335,
+    "question": "Rev Furniture has high-quality handmade goods and reasonable delivery ____.",
+    "choices": {
+      "A": "routines",
+      "B": "trucks",
+      "C": "duties",
+      "D": "fees"
+    },
+    "answer": "D",
+    "explanation_th": "Collocation: 'delivery fees' หมายถึง ค่าธรรมเนียมการจัดส่ง ซึ่งเข้ากับบริบทการซื้อขายสินค้ามากที่สุด"
+  },
+  {
+    "id": 336,
+    "question": "The Fort Myers Garden Club ____ a monthly newsletter to its members to keep them informed.",
+    "choices": {
+      "A": "circulates",
+      "B": "was circulated",
+      "C": "to circulate",
+      "D": "has been circulated"
+    },
+    "answer": "A",
+    "explanation_th": "Subject-Verb Agreement: ประธานเป็นเอกพจน์และประโยคเป็น Active Voice (สโมสรเป็นผู้ส่งข่าวสาร) จึงใช้ Present Simple 'circulates'"
+  },
+  {
+    "id": 337,
+    "question": "Decorated with fascinating ____, the hotel's lobby is a great place to pass the time while waiting for someone.",
+    "choices": {
+      "A": "photographer",
+      "B": "photographed",
+      "C": "photographs",
+      "D": "photographic"
+    },
+    "answer": "C",
+    "explanation_th": "Noun: หลัง Adjective (fascinating) ต้องตามด้วยคำนาม ในที่นี้ต้องเป็นรูปพหูพจน์ 'photographs' (ภาพถ่ายหลายใบ) เพื่อความหมายที่เหมาะสม"
+  },
+  {
+    "id": 338,
+    "question": "At the end of the lease period, ____ keys to the apartment must be returned to the building owner.",
+    "choices": {
+      "A": "each",
+      "B": "all",
+      "C": "another",
+      "D": "others"
+    },
+    "answer": "B",
+    "explanation_th": "Determiner: 'all' ใช้ขยายคำนามพหูพจน์ (keys) ได้ ในขณะที่ each และ another ต้องใช้กับนามเอกพจน์"
+  },
+  {
+    "id": 339,
+    "question": "The chemical can be hazardous if it gets in contact with bare skin, so be sure to handle it ____.",
+    "choices": {
+      "A": "carefully",
+      "B": "fairly",
+      "C": "currently",
+      "D": "barely"
+    },
+    "answer": "A",
+    "explanation_th": "Adverb: ใช้ 'carefully' (อย่างระมัดระวัง) ขยายกริยา handle เพื่อให้สอดคล้องกับคำเตือนว่าสารเคมีมีอันตราย"
+  },
+  {
+    "id": 340,
+    "question": "Tourism in Palm Valley has declined steadily ____ the past few years due to the rising cost of flights.",
+    "choices": {
+      "A": "over",
+      "B": "of",
+      "C": "beneath",
+      "D": "then"
+    },
+    "answer": "A",
+    "explanation_th": "Preposition of Time: 'over' ใช้คู่กับช่วงเวลา (over the past few years) หมายถึง ตลอดระยะเวลาหลายปีที่ผ่านมา"
+  },
+  {
+    "id": 341,
+    "question": "Most of the patient files are stored ____ secure cabinets on the fourth floor, which has a high level of security.",
+    "choices": {
+      "A": "as",
+      "B": "to",
+      "C": "in",
+      "D": "down"
+    },
+    "answer": "C",
+    "explanation_th": "Preposition: 'stored in' เป็นสำนวนที่ใช้บอกสถานที่เก็บของ (เก็บไว้ในตู้)"
+  },
+  {
+    "id": 342,
+    "question": "Because of a lack of space at the warehouse, some goods will be sent ____ to the store from the manufacturer.",
+    "choices": {
+      "A": "directs",
+      "B": "director",
+      "C": "directly",
+      "D": "direction"
+    },
+    "answer": "C",
+    "explanation_th": "Adverb: ใช้ 'directly' (โดยตรง) ขยายกริยา sent เพื่อบอกวิธีการขนส่งสินค้า"
+  },
+  {
+    "id": 343,
+    "question": "____ the expansion to the Phoenix Building be approved, construction will begin at the beginning of March.",
+    "choices": {
+      "A": "Should",
+      "B": "Since",
+      "C": "Did",
+      "D": "While"
+    },
+    "answer": "A",
+    "explanation_th": "Inversion (If-clause): ใช้ 'Should' วางหน้าประธานเพื่อแทน 'If' ในประโยคเงื่อนไข (Should the expansion be approved = If the expansion should be approved)"
+  },
+  {
+    "id": 344,
+    "question": "Although the CEO spoke to reporters at the press conference, he failed to provide ____ answers to their questions.",
+    "choices": {
+      "A": "satisfies",
+      "B": "satisfactory",
+      "C": "satisfaction",
+      "D": "satisfactorily"
+    },
+    "answer": "B",
+    "explanation_th": "Adjective: 'satisfactory' (น่าพึงพอใจ) ใช้ขยายคำนาม answers"
+  },
+  {
+    "id": 345,
+    "question": "Fans of the Galaxy Battle adventure series are ____ awaiting the release of the new film by director Rick Keller.",
+    "choices": {
+      "A": "fairly",
+      "B": "precisely",
+      "C": "repeatedly",
+      "D": "eagerly"
+    },
+    "answer": "D",
+    "explanation_th": "Vocabulary/Adverb: 'eagerly awaiting' เป็นกลุ่มคำที่ใช้บ่อย หมายถึง เฝ้ารออย่างกระตือรือร้น"
+  },
+  {
+    "id": 346,
+    "question": "The hotel works with several distributors in the region to ensure a ____ supply of cleaning products.",
+    "choices": {
+      "A": "constant",
+      "B": "portable",
+      "C": "reluctant",
+      "D": "previous"
+    },
+    "answer": "A",
+    "explanation_th": "Vocabulary: 'constant supply' หมายถึง การจัดหา/อุปทานที่ต่อเนื่องและสม่ำเสมอ"
+  },
+  {
+    "id": 347,
+    "question": "The office manager held a last-minute meeting ____ the sudden resignation of the company's president.",
+    "choices": {
+      "A": "concerning",
+      "B": "whereas",
+      "C": "until",
+      "D": "within"
+    },
+    "answer": "A",
+    "explanation_th": "Preposition: 'concerning' มีความหมายเดียวกับ 'about' หรือ 'regarding' (เกี่ยวกับ)"
+  },
+  {
+    "id": 348,
+    "question": "The first topic in the safety training covered ____ it is necessary to contact emergency medical personnel.",
+    "choices": {
+      "A": "when",
+      "B": "who",
+      "C": "what",
+      "D": "which"
+    },
+    "answer": "A",
+    "explanation_th": "Noun Clause/Conjunction: 'when' ใช้เชื่อมเพื่อบอกเงื่อนไขด้านเวลา (ครอบคลุมถึงเรื่องที่ว่า 'เมื่อไหร่' ที่จำเป็นต้องติดต่อเจ้าหน้าที่)"
+  },
+  {
+    "id": 349,
+    "question": "Ms. Lang uses Sky Couriers to send packages because she knows the service will be ____.",
+    "choices": {
+      "A": "prompts",
+      "B": "promptly",
+      "C": "promptness",
+      "D": "prompt"
+    },
+    "answer": "D",
+    "explanation_th": "Adjective: หลัง Linking Verb (be) ต้องใช้ Adjective เพื่อบอกลักษณะของประธาน (service) ในที่นี้ prompt แปลว่า รวดเร็ว/ทันเวลา"
+  },
+  {
+    "id": 350,
+    "question": "The parking policy that ____ by city officials last month resulted in a great deal of confusion among residents.",
+    "choices": {
+      "A": "had been implementing",
+      "B": "was implemented",
+      "C": "will have been implemented",
+      "D": "had implemented"
+    },
+    "answer": "B",
+    "explanation_th": "Passive Voice (Past Simple): นโยบาย 'ถูกนำมาใช้' (was implemented) และระบุเวลาในอดีตชัดเจนคือ last month"
+  },
+  {
+    "id": 351,
+    "question": "The ticket allows you to visit all sections of the museum's permanent gallery ____ not its special exhibits.",
+    "choices": {
+      "A": "or",
+      "B": "but",
+      "C": "so",
+      "D": "as"
+    },
+    "answer": "B",
+    "explanation_th": "Conjunction: ใช้ 'but' เพื่อแสดงความขัดแย้ง (เข้าชมได้ทุกส่วน 'แต่' ยกเว้นนิทรรศการพิเศษ)"
+  },
+  {
+    "id": 352,
+    "question": "Not until her book was published did the author speak ____ about her inspiration for writing it.",
+    "choices": {
+      "A": "publicity",
+      "B": "publicly",
+      "C": "public",
+      "D": "publicized"
+    },
+    "answer": "B",
+    "explanation_th": "Adverb: ใช้ 'publicly' (อย่างเป็นสาธารณะ/ต่อหน้าสื่อ) ขยายกริยา speak"
+  },
+  {
+    "id": 353,
+    "question": "____ its positive effect on the environment, the recycling program will generate extra income for the city.",
+    "choices": {
+      "A": "Besides",
+      "B": "Among",
+      "C": "Instead",
+      "D": "Toward"
+    },
+    "answer": "A",
+    "explanation_th": "Preposition: 'Besides' หมายถึง 'นอกจาก...แล้วยังมี...' ใช้เพื่อเพิ่มข้อมูลเสริมในเชิงบวก"
+  },
+  {
+    "id": 354,
+    "question": "The factory increased productivity by nearly thirty percent through equipment ____ made possible by a federal grant.",
+    "choices": {
+      "A": "modernize",
+      "B": "modernization",
+      "C": "modernized",
+      "D": "modernizes"
+    },
+    "answer": "B",
+    "explanation_th": "Compound Noun: ใช้ 'modernization' ทำหน้าที่เป็นคำนามหลัก โดยมี equipment มาขยาย (การทำให้อุปกรณ์ทันสมัย)"
+  },
+  {
+    "id": 355,
+    "question": "Applicants must be at least eighteen years old ____ participate in the amateur photography contest.",
+    "choices": {
+      "A": "even though",
+      "B": "in order to",
+      "C": "on behalf of",
+      "D": "so that"
+    },
+    "answer": "B",
+    "explanation_th": "Conjunction of Purpose: 'in order to' ตามด้วย V.inf เพื่อบอกวัตถุประสงค์ (เพื่อที่จะเข้าร่วม...)"
+  },
+  {
+    "id": 356,
+    "question": "All patrons of the Vanceville Public Library must agree to ____ by the library's rules and regulations.",
+    "choices": {
+      "A": "conform",
+      "B": "accompany",
+      "C": "establish",
+      "D": "abide"
+    },
+    "answer": "D",
+    "explanation_th": "Phrasal Verb: 'abide by' เป็นสำนวนเฉพาะ แปลว่า ปฏิบัติตาม (กฎเกณฑ์/ข้อตกลง)"
+  },
+  {
+    "id": 357,
+    "question": "The news program is ____ to countries around the world in real time through a continuous satellite feed.",
+    "choices": {
+      "A": "featured",
+      "B": "equipped",
+      "C": "determined",
+      "D": "transmitted"
+    },
+    "answer": "D",
+    "explanation_th": "Vocabulary (Passive): 'transmitted' แปลว่า ถูกถ่ายทอด/ส่งสัญญาณ เหมาะกับบริบทของรายการข่าวและดาวเทียม"
+  },
+  {
+    "id": 358,
+    "question": "Trash bins are ____ placed throughout the amusement park to reduce the amount of litter left on the ground.",
+    "choices": {
+      "A": "strategic",
+      "B": "strategized",
+      "C": "strategically",
+      "D": "strategy"
+    },
+    "answer": "C",
+    "explanation_th": "Adverb: ใช้ 'strategically' (อย่างมีกลยุทธ์/อย่างถูกตำแหน่ง) ขยายกริยาช่อง 3 (placed)"
+  },
+  {
+    "id": 359,
+    "question": "The supervisor decided to introduce a relaxed dress code on Fridays in an attempt to improve staff ____.",
+    "choices": {
+      "A": "reimbursement",
+      "B": "appointment",
+      "C": "morale",
+      "D": "resource"
+    },
+    "answer": "C",
+    "explanation_th": "Vocabulary: 'staff morale' หมายถึง ขวัญและกำลังใจของพนักงาน"
+  },
+  {
+    "id": 360,
+    "question": "A protective substance was applied to the new surface of the parking lot to keep it from ____ over time.",
+    "choices": {
+      "A": "revealing",
+      "B": "commuting",
+      "C": "overtaking",
+      "D": "deteriorating"
+    },
+    "answer": "D",
+    "explanation_th": "Gerund: หลัง Preposition (from) ต้องใช้ V-ing และ 'deteriorating' แปลว่า เสื่อมสภาพ/ทรุดโทรม"
+  },
+  {
+    "id": 361,
+    "question": "The sales director believes that an eight percent increase in sales next quarter is a readily ____ goal.",
+    "choices": {
+      "A": "achieve",
+      "B": "achievable",
+      "C": "achievement",
+      "D": "achieving"
+    },
+    "answer": "B",
+    "explanation_th": "Adjective: 'achievable' (ที่สามารถทำให้สำเร็จได้) วางไว้หน้า Noun (goal) เพื่อขยายเป้าหมาย"
+  },
+  {
+    "id": 362,
+    "question": "Because Ms. Ferris did not have her ID card with her, the security guard ____ to allow her to enter the building.",
+    "choices": {
+      "A": "refuse",
+      "B": "refusal",
+      "C": "refusing",
+      "D": "refused"
+    },
+    "answer": "D",
+    "explanation_th": "Tense: ประโยคส่วนแรกเป็นอดีต (did not have) ส่วนหลังจึงต้องเป็น Past Simple 'refused' เพื่อให้สอดคล้องกัน"
+  },
+  {
+    "id": 363,
+    "question": "Although the logos had a ____ similar design, they were created by two completely unrelated companies.",
+    "choices": {
+      "A": "steadily",
+      "B": "remarkably",
+      "C": "consecutively",
+      "D": "unanimously"
+    },
+    "answer": "B",
+    "explanation_th": "Adverb: 'remarkably' (อย่างน่าทึ่ง/อย่างมาก) ใช้ขยาย Adjective (similar) เพื่อเน้นความคล้ายคลึง"
+  }
+]
